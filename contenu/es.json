@@ -1,0 +1,1364 @@
+[
+  {
+    "mois": 1,
+    "theme": "Empezar de nuevo con buenas bases",
+    "intro": "Tu recorrido de 30 días ha terminado: es el buen momento para mirar lo que de verdad gastaste y ver adónde fue tu dinero. Este mes haces tu balance sin juzgarte y luego vuelves a poner dinero en tu Colchón para avanzar con más calma.",
+    "defis": [
+      {
+        "titre": "Hacer el balance de los gastos del mes que acaba de pasar",
+        "but": "Ver con claridad adónde fue tu dinero durante los últimos 30 días, sobre por sobre.",
+        "etapes": [
+          "Junta tus rastros: historial de Mobile Money, cuaderno, recibos, mensajes de pago.",
+          "Pon cada gasto en uno de los 5 sobres: Casa, Familia, Colchón, Puente hacia el mañana, Tú.",
+          "Compara con los montos que habías previsto y anota las 2 diferencias más grandes."
+        ]
+      },
+      {
+        "titre": "Volver a llenar el Colchón",
+        "but": "Volver a poner dinero en tu ahorro de seguridad, poco a poco, sin tocarlo para otra cosa.",
+        "etapes": [
+          "Mira cuánto hay hoy en tu Colchón y cuánto falta para cubrir un mes de gastos de la casa.",
+          "Fija un monto pequeño para depositar cada vez que entra dinero, por ejemplo 2 000 o 5 000 FCFA.",
+          "Haz tu depósito el día en que entra el dinero, antes de cualquier otro gasto, y anótalo en la aplicación."
+        ]
+      }
+    ],
+    "semaines": [
+      {
+        "lundi": {
+          "titre": "El reto de la semana: juntar todos tus rastros",
+          "texte": "Esta semana juntas todo lo que muestra tus gastos de los últimos 30 días: historial de Mobile Money, recibos, cuaderno, mensajes. No ordenes todavía, solo junta. Diez minutos al día bastan."
+        },
+        "mercredi": {
+          "conseil": "Tu historial de Mobile Money suele ser tu mejor memoria. Revisa las operaciones una por una y anota las que habías olvidado. No es un juicio, es una foto.",
+          "quiz": [
+            {
+              "q": "¿Por qué hacer el balance del mes pasado?",
+              "options": [
+                "Para ver adónde va de verdad el dinero",
+                "Para reprocharte tus errores pasados",
+                "Para tener derecho a gastar más"
+              ],
+              "bonne": 0,
+              "explication": "El balance sirve para ver claro, no para juzgarte: es la base para decidir mejor."
+            },
+            {
+              "q": "Un gasto de 500 FCFA no está anotado en ningún lado. ¿Qué haces?",
+              "options": [
+                "Lo olvido, es muy poco",
+                "Lo cuento dos veces",
+                "Lo anoto con los demás"
+              ],
+              "bonne": 2,
+              "explication": "Las sumas pequeñas repetidas terminan pesando mucho: también cuentan."
+            },
+            {
+              "q": "¿Dónde encuentras más rápido tus gastos del mes?",
+              "options": [
+                "En los recuerdos de tus familiares",
+                "En el historial de Mobile Money",
+                "En un extracto viejo de hace un año"
+              ],
+              "bonne": 1,
+              "explication": "El historial guarda el rastro de cada envío y de cada pago."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: guarda tus recibos",
+          "texte": "El fin de semana, los gastos pequeños se multiplican: salidas, transporte, cuotas, donaciones. Guarda cada recibo o anota cada suma esa misma noche para no perder nada.",
+          "phrase": "Estoy haciendo mis cuentas ahora, así que te digo lo que puedo dar cuando las termine."
+        },
+        "dimanche": {
+          "question": "¿Junté todos los rastros de mis gastos de los últimos 30 días?",
+          "aide": "Haz la lista de lo que todavía falta y del lugar donde puedes encontrarlo."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: poner cada gasto en su sobre",
+          "texte": "Esta semana tomas tus rastros y pones cada gasto en uno de los 5 sobres. Luego comparas con lo que habías previsto. Anota las 2 diferencias más grandes."
+        },
+        "mercredi": {
+          "conseil": "Cuando un gasto duda entre dos sobres, elige el que mejor explica por qué lo hiciste. El saldo de teléfono de un primo va en el sobre Familia, no en Casa. Una clasificación honesta hace útil tu balance.",
+          "quiz": [
+            {
+              "q": "Pagaste las medicinas de tu tía. ¿En qué sobre?",
+              "options": [
+                "El Puente hacia el mañana",
+                "La Familia",
+                "El Colchón"
+              ],
+              "bonne": 1,
+              "explication": "La ayuda a la familia extendida va en el sobre Familia, con su tope."
+            },
+            {
+              "q": "Tu sobre Familia pasó lo que habías previsto. ¿Qué haces?",
+              "options": [
+                "Busco qué lo hizo subir",
+                "Elimino este sobre Familia",
+                "Hago como si nada pasara"
+              ],
+              "bonne": 0,
+              "explication": "Entender la causa de una diferencia te ayuda a ajustar tu tope o tu forma de responder."
+            },
+            {
+              "q": "¿Qué sobre tiene prioridad?",
+              "options": [
+                "Tú",
+                "La Familia",
+                "La Casa"
+              ],
+              "bonne": 2,
+              "explication": "La Casa va primero: alquiler, comida, agua, electricidad, transporte, escuela."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: mira tu sobre Familia",
+          "texte": "Antes de una ceremonia o una visita, mira cuánto queda en tu sobre Familia. Si está casi vacío, tu tabla de duelos y ceremonias decide por ti.",
+          "phrase": "Mi sobre Familia de este mes está casi vacío. Puedo dar este pequeño monto hoy, no más."
+        },
+        "dimanche": {
+          "question": "¿Cuáles son las 2 diferencias más grandes entre lo que había previsto y lo que gasté?",
+          "aide": "Para cada diferencia, escribe una razón y una pequeña cosa que cambiar el próximo mes."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: fijar tu depósito en el Colchón",
+          "texte": "Esta semana miras cuánto hay en tu Colchón y cuánto falta para cubrir un mes de gastos de la casa. Luego fijas un monto pequeño para depositar cada vez que entra dinero, por ejemplo 2 000 FCFA."
+        },
+        "mercredi": {
+          "conseil": "Un depósito pequeño y regular vale más que un depósito grande que nunca llega. Elige un monto que puedas mantener incluso en un mes difícil. Podrás aumentarlo más adelante.",
+          "quiz": [
+            {
+              "q": "¿Cuál es el primer objetivo del Colchón?",
+              "options": [
+                "Un año de salario de una vez",
+                "Un mes de gastos de la casa",
+                "El presupuesto de las ceremonias"
+              ],
+              "bonne": 1,
+              "explication": "Primero se busca un mes de gastos de la casa, luego tres meses."
+            },
+            {
+              "q": "Tu ingreso es irregular. ¿Cómo llenas tu Colchón?",
+              "options": [
+                "Un depósito pequeño cada vez que entra",
+                "Esperar un mes muy bueno para eso",
+                "Pedir prestado para llenarlo rápido"
+              ],
+              "bonne": 0,
+              "explication": "Un depósito pequeño cada vez que entra dinero crea el hábito, aunque los montos cambien."
+            },
+            {
+              "q": "¿Dónde guardar el dinero del Colchón?",
+              "options": [
+                "Con el dinero de la casa",
+                "En tu monedero del día",
+                "En un lugar aparte"
+              ],
+              "bonne": 2,
+              "explication": "El Colchón se queda separado para no gastarlo sin pensar."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: protege tu Colchón",
+          "texte": "Este fin de semana puede llegar un pedido urgente. Recuerda que el Colchón sirve para los verdaderos imprevistos de tu casa, no para salidas ni cuotas.",
+          "phrase": "Este dinero está reservado para las urgencias de mi casa. No puedo tocarlo, pero puedo ayudarte a buscar otra solución."
+        },
+        "dimanche": {
+          "question": "¿Qué monto decidí poner en mi Colchón cada vez que entra dinero?",
+          "aide": "Escribe el monto y el día en que harás tu próximo depósito."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: depositar primero",
+          "texte": "Esta semana, en cuanto entra dinero, haces tu depósito en el Colchón antes de cualquier otro gasto. Luego lo anotas en la aplicación. Es la regla: págate primero."
+        },
+        "mercredi": {
+          "conseil": "Haz tu depósito el mismo día en que entra el dinero, si no se va a otro lado. Una cuenta de Mobile Money aparte o un sobre cerrado te ayuda a no tocarlo. Cada depósito anotado te muestra que avanzas.",
+          "quiz": [
+            {
+              "q": "Llega tu salario. ¿Qué haces primero?",
+              "options": [
+                "Pago las salidas previstas",
+                "Respondo a los pedidos recibidos",
+                "Deposito en el Colchón"
+              ],
+              "bonne": 2,
+              "explication": "Págate primero: lo que espera al final del mes casi nunca se queda."
+            },
+            {
+              "q": "Tuviste que usar una parte del Colchón para una verdadera urgencia. ¿Y después?",
+              "options": [
+                "Vuelvo a llenarlo",
+                "Abandono el ahorro",
+                "Lo lleno con un crédito"
+              ],
+              "bonne": 0,
+              "explication": "El Colchón está hecho para usarse: se vuelve a llenar, poco a poco."
+            },
+            {
+              "q": "¿Para qué sirve sobre todo tu Colchón?",
+              "options": [
+                "Comprar un teléfono nuevo",
+                "Hacer frente a un imprevisto",
+                "Pagar las cuotas"
+              ],
+              "bonne": 1,
+              "explication": "Es tu ahorro de seguridad, y también tu libertad de decir no."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: no prestes el dinero del Colchón",
+          "texte": "Este fin de semana pueden pedirte un préstamo. Si no puedes perder ese dinero, no puedes prestarlo.",
+          "phrase": "Ya no hago préstamos, porque este dinero me protege en caso de urgencia. Si puedo dar un poco, te lo diré."
+        },
+        "dimanche": {
+          "question": "¿Cuánto deposité en mi Colchón este mes, y cuál es mi próximo escalón?",
+          "aide": "Compara con un mes de gastos de la casa y anota el próximo pasito."
+        }
+      }
+    ]
+  },
+  {
+    "mois": 2,
+    "theme": "Hacer que tu salario dure hasta el final del mes",
+    "intro": "Ahora sabes adónde va tu dinero; este mes aprendes a hacerlo durar hasta el final. Mantienes tus 5 sobres durante 30 días completos y luego encuentras las pequeñas fugas que vacían tu monedero sin ruido.",
+    "defis": [
+      {
+        "titre": "Mantener los 5 sobres un mes completo",
+        "but": "Respetar tus 5 sobres del primer al último día del mes, sin sacar de uno para otro.",
+        "etapes": [
+          "El día en que llega tu ingreso, divídelo enseguida en 5 sobres con montos escritos.",
+          "Antes de cada gasto, pregúntate de qué sobre sale y cuánto queda en él.",
+          "Cada domingo, anota lo que queda en cada sobre y ajusta tus gastos de la semana."
+        ]
+      },
+      {
+        "titre": "Encontrar y cortar 3 pequeñas fugas de dinero",
+        "but": "Encontrar 3 gastos pequeños que se repiten a menudo y reducirlos o dejarlos.",
+        "etapes": [
+          "Durante una semana, anota todos tus gastos pequeños, incluso 200 o 500 FCFA.",
+          "Marca con un círculo los 3 que más se repiten y calcula lo que cuestan en un mes.",
+          "Para cada uno, decide una regla simple: reducir, reemplazar o dejar, y luego pon el dinero ganado en el Colchón o en el Puente hacia el mañana."
+        ]
+      }
+    ],
+    "semaines": [
+      {
+        "lundi": {
+          "titre": "El reto de la semana: dividir tu ingreso el mismo día",
+          "texte": "Esta semana, en cuanto llega tu ingreso, lo divides en 5 sobres con montos escritos. Primero Casa, luego Familia, Colchón, Puente hacia el mañana y Tú. Anota los 5 montos donde los veas a menudo."
+        },
+        "mercredi": {
+          "conseil": "Antes de pagar, hazte una sola pregunta: ¿de qué sobre sale este dinero? Si la respuesta no está clara, espera un día antes de pagar. Esta pequeña pausa evita muchas compras de las que te arrepientes.",
+          "quiz": [
+            {
+              "q": "¿Cuándo hay que dividir tu ingreso en sobres?",
+              "options": [
+                "Al final del mes",
+                "El día en que llega",
+                "Cuando queda poco"
+              ],
+              "bonne": 1,
+              "explication": "Cada franco recibe su destino antes del primer gasto."
+            },
+            {
+              "q": "El sobre Casa está vacío el día 20. ¿Qué haces?",
+              "options": [
+                "Busco por qué y ajusto",
+                "Saco del Colchón para salir",
+                "Dejo de anotar todos mis gastos"
+              ],
+              "bonne": 0,
+              "explication": "Pasarse muestra que hay que revisar un monto, no que el método no funcione."
+            },
+            {
+              "q": "Los porcentajes de los sobres son:",
+              "options": [
+                "Reglas imposibles de cambiar",
+                "Los mismos para todo el mundo",
+                "Referencias que adaptas a tu vida"
+              ],
+              "bonne": 2,
+              "explication": "Con un ingreso pequeño, Casa puede subir a 60 u 80 %: se parte de las referencias y se ajusta."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la salida sale del sobre Tú",
+          "texte": "Una salida con amigos este fin de semana se paga con el sobre Tú, no con Casa. Mira lo que queda en él antes de salir.",
+          "phrase": "Voy con gusto, pero este mes cuido mi presupuesto. ¿Podemos elegir un lugar sencillo?"
+        },
+        "dimanche": {
+          "question": "¿Dividí mi ingreso en 5 sobres el mismo día en que llegó?",
+          "aide": "Si no está hecho, escribe qué te lo impidió y cuándo lo harás."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: aguantar hasta el último día",
+          "texte": "Esta semana sigues lo que queda en cada sobre para llegar al final del mes. Si un sobre baja demasiado rápido, frenas ese gasto. No sacas de otro sobre para llenarlo."
+        },
+        "mercredi": {
+          "conseil": "Divide lo que queda en el sobre Casa entre los días que faltan. Así obtienes tu presupuesto por día, fácil de seguir. Por ejemplo, 30 000 FCFA para 10 días son 3 000 FCFA por día.",
+          "quiz": [
+            {
+              "q": "Quedan 20 000 FCFA en el sobre Casa para 10 días. ¿Tu presupuesto por día?",
+              "options": [
+                "1 000 FCFA",
+                "5 000 FCFA",
+                "2 000 FCFA"
+              ],
+              "bonne": 2,
+              "explication": "20 000 dividido entre 10 días da 2 000 FCFA por día."
+            },
+            {
+              "q": "Tu sobre Familia está vacío y un primo pide ayuda. ¿Qué haces?",
+              "options": [
+                "Saco del sobre Casa",
+                "Le digo que está vacío",
+                "Pido un crédito para ayudarlo"
+              ],
+              "bonne": 1,
+              "explication": "Cuando el sobre Familia está vacío, está vacío: decide el sobre, no la emoción."
+            },
+            {
+              "q": "¿Por qué evitar sacar de un sobre para otro?",
+              "options": [
+                "Para mantener protegida cada necesidad",
+                "Porque lo prohíbe la ley",
+                "Para tener menos sobres"
+              ],
+              "bonne": 0,
+              "explication": "Cada sobre protege una necesidad: mezclarlos es dejar una sin cubrir."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los pedidos de fin de mes",
+          "texte": "A fin de mes, los pedidos de dinero suelen llegar cuando tus sobres están bajos. Ten una frase lista para responder sin culpa.",
+          "phrase": "Mi presupuesto para la familia de este mes ya está usado. Anoto tu pedido y te respondo cuando llegue mi próximo ingreso."
+        },
+        "dimanche": {
+          "question": "¿Qué sobre fue el más difícil de mantener esta semana, y por qué?",
+          "aide": "Escribe una sola cosa que harás distinto la próxima semana."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: anotar todos los gastos pequeños",
+          "texte": "Esta semana anotas cada gasto pequeño, incluso 200 o 500 FCFA: buñuelos, saldo, taxi, bebidas. Por la noche, toma dos minutos para completar tu lista. Ahí se esconden las fugas."
+        },
+        "mercredi": {
+          "conseil": "Una fuga es un gasto pequeño que se repite tan a menudo que ya no lo ves. Multiplica su precio por las veces que aparece en el mes. Por ejemplo, 500 FCFA por día son 15 000 FCFA en 30 días.",
+          "quiz": [
+            {
+              "q": "¿Qué es una pequeña fuga de dinero?",
+              "options": [
+                "El pago del alquiler del mes",
+                "Un gasto pequeño repetido",
+                "Un depósito hecho en el Colchón"
+              ],
+              "bonne": 1,
+              "explication": "Pequeño cada vez, se vuelve pesado al repetirse."
+            },
+            {
+              "q": "Gastas 300 FCFA cada día en bebidas. ¿Cuánto en 30 días?",
+              "options": [
+                "9 000 FCFA",
+                "3 000 FCFA",
+                "30 000 FCFA"
+              ],
+              "bonne": 0,
+              "explication": "300 multiplicado por 30 da 9 000 FCFA."
+            },
+            {
+              "q": "¿Por qué anotar incluso las sumas más pequeñas?",
+              "options": [
+                "Para llenar bien el cuaderno",
+                "Para mostrarlas a la familia",
+                "Porque se van sumando"
+              ],
+              "bonne": 2,
+              "explication": "A menudo son las sumas pequeñas olvidadas las que vacían el sobre."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los gastos pequeños de las salidas",
+          "texte": "El fin de semana, los gastos pequeños se encadenan: bebidas, parrilladas, transporte. Anótalos sobre la marcha para verlos de verdad.",
+          "phrase": "Este fin de semana cuido mis gastos. Pongo mi parte, no más."
+        },
+        "dimanche": {
+          "question": "¿Qué gastos pequeños se repiten más en mi lista de la semana?",
+          "aide": "Marca con un círculo los 3 que más se repiten y anota su costo en un mes."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: cortar tus 3 fugas",
+          "texte": "Esta semana, para cada una de tus 3 fugas, eliges una regla simple: reducir, reemplazar o dejar. El dinero que ya no gastas va al Colchón o al Puente hacia el mañana. Anota lo que apartaste."
+        },
+        "mercredi": {
+          "conseil": "Cortar una fuga no quiere decir quitarte todo placer. Cambiar la bebida comprada cada día por una el fin de semana ya es un corte real. Una regla suave se mantiene más tiempo que una regla dura.",
+          "quiz": [
+            {
+              "q": "¿Qué regla ayuda más a cortar una fuga?",
+              "options": [
+                "Una regla simple y precisa",
+                "Una promesa vaga, sin fecha",
+                "Dejarlo todo de golpe"
+              ],
+              "bonne": 0,
+              "explication": "Una regla clara, como «una vez por semana», se sigue más fácil."
+            },
+            {
+              "q": "Cortaste una fuga y guardaste 5 000 FCFA. ¿Dónde ponerlos?",
+              "options": [
+                "En una nueva salida",
+                "En los pedidos del fin de semana",
+                "En el Colchón o el Puente"
+              ],
+              "bonne": 2,
+              "explication": "El dinero ahorrado sirve a tu futuro si cambia de sobre enseguida."
+            },
+            {
+              "q": "Caíste una vez en una fuga. ¿Qué haces?",
+              "options": [
+                "Abandono todo el reto",
+                "Retomo mi regla",
+                "Me hago reproches"
+              ],
+              "bonne": 1,
+              "explication": "Un desliz no borra el esfuerzo: simplemente retomas la regla."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: mantén tus nuevas reglas",
+          "texte": "El fin de semana es cuando vuelven los viejos hábitos. Ten presentes tus 3 reglas y lo que cada una te hace guardar.",
+          "phrase": "Estoy cambiando algunos hábitos ahora. Gracias por apoyarme, aunque gaste menos que antes."
+        },
+        "dimanche": {
+          "question": "¿Cuánto dinero guardé al cortar mis 3 fugas, y dónde lo puse?",
+          "aide": "Suma lo que cada regla te hizo guardar y anota el sobre que lo recibió."
+        }
+      }
+    ]
+  },
+  {
+    "mois": 3,
+    "theme": "La familia extendida",
+    "intro": "Primos, tíos, tías, vecinos: la familia extendida suele contar contigo, y los pedidos llegan sin avisar. Este mes aprendes a mantener tu tope Familia y a decir no con respeto, sin romper los lazos.",
+    "defis": [
+      {
+        "titre": "Mantener el tope del sobre Familia sin pasarlo",
+        "but": "Mantener lo que das a la familia extendida dentro del límite que fijaste con calma.",
+        "etapes": [
+          "Vuelve a leer tu tope Familia y sus tres partes, y ajústalo si tu ingreso cambió.",
+          "Anota cada salida del sobre Familia el mismo día, con el monto y la persona.",
+          "Cuando el sobre está vacío, deja el pedido para más tarde en lugar de sacar de otro sobre."
+        ]
+      },
+      {
+        "titre": "Decir no tres veces con las frases preparadas",
+        "but": "Usar tus frases preparadas con calma para rechazar tres pedidos, con respeto y sin largas excusas.",
+        "etapes": [
+          "Elige tus tres frases, vuelve a escribirlas con tus palabras y guárdalas en tu teléfono.",
+          "En cada pedido que tu sobre Familia no puede cubrir, usa una de tus frases.",
+          "Después de cada no, anota quién pidió, la frase usada y cómo te sientes."
+        ]
+      }
+    ],
+    "semaines": [
+      {
+        "lundi": {
+          "titre": "El reto de la semana: revisar tu tope Familia",
+          "texte": "Abre tu sobre Familia y vuelve a leer el tope que fijaste. Verifica que cabe en tu ingreso actual y que sus tres partes están claras. Esta semana, anota cada salida el mismo día, incluso 500 FCFA."
+        },
+        "mercredi": {
+          "conseil": "Un tope no es un castigo para tu familia. Es el límite que te permite ayudar cada mes sin agotarte. Lo que decides con calma te protege de las decisiones tomadas bajo la emoción.",
+          "quiz": [
+            {
+              "q": "¿Para qué sirve el tope del sobre Familia?",
+              "options": [
+                "Ayudar sin poner la casa en peligro",
+                "Mostrar a la familia todo lo que tienes",
+                "No darle nunca más nada a nadie"
+              ],
+              "bonne": 0,
+              "explication": "El tope te permite ayudar a la familia y a la vez proteger el sobre Casa, que va primero."
+            },
+            {
+              "q": "Llega un pedido y tu sobre Familia está vacío. ¿Qué haces?",
+              "options": [
+                "Saco del sobre Casa",
+                "Pido un pequeño crédito para dar",
+                "Anoto el pedido para más tarde"
+              ],
+              "bonne": 2,
+              "explication": "Cuando el sobre está vacío, está vacío: no se saca de otro lado ni se pide prestado para dar."
+            },
+            {
+              "q": "¿Cuándo anotar una salida del sobre Familia?",
+              "options": [
+                "A fin de mes, de memoria",
+                "El mismo día, con el monto",
+                "Solo para los montos grandes"
+              ],
+              "bonne": 1,
+              "explication": "Anotar el mismo día evita los «un poco aquí, un poco allá» que vacían el sobre sin que lo veas."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los pedidos pequeños",
+          "texte": "El fin de semana, los pedidos pequeños se multiplican: saldo de teléfono, transporte, una comida. Antes de salir, mira cuánto queda en tu sobre Familia.",
+          "phrase": "Esta vez no puedo, mi presupuesto para la familia ya está previsto. Anoto tu pedido y te respondo más tarde."
+        },
+        "dimanche": {
+          "question": "¿Cuánto salió de tu sobre Familia esta semana, y para quién?",
+          "aide": "Suma las salidas anotadas y compara con lo que queda hasta el final de tu mes."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: aguantar hasta el final del mes",
+          "texte": "Mira lo que queda en tu sobre Familia y cuántos días quedan en tu mes. Si llega un pedido grande, compáralo con tu tabla de duelos y ceremonias antes de responder. Tu meta: terminar el mes sin pasar tu tope."
+        },
+        "mercredi": {
+          "conseil": "Guarda una pequeña parte del sobre Familia para lo imprevisto, como un duelo o una enfermedad. Si no se usa, decides en la cita del domingo adónde va. Así, el final del mes deja de ser el momento más duro.",
+          "quiz": [
+            {
+              "q": "Un tío pide una suma grande para una ceremonia. ¿Tu primer reflejo?",
+              "options": [
+                "Decir sí para no pasar vergüenza",
+                "Mirar mi tabla hecha con calma",
+                "Prometer todo y ver después"
+              ],
+              "bonne": 1,
+              "explication": "La tabla de duelos y ceremonias se decide antes, no durante: te dice lo que de verdad puedes dar."
+            },
+            {
+              "q": "Llegaste a tu tope Familia antes de lo previsto. ¿Qué hacer en la cita del domingo?",
+              "options": [
+                "Entender por qué y ajustar",
+                "Duplicar el tope sin pensar",
+                "No volver a ayudar a nadie"
+              ],
+              "bonne": 0,
+              "explication": "La cita del domingo sirve para entender lo que pasó y ajustar con calma, no para cambiarlo todo."
+            },
+            {
+              "q": "Para un gasto común, como la salud de una tía, ¿el mejor camino?",
+              "options": [
+                "Cargarlo todo sin decir nada",
+                "Soltarlo sin avisar a nadie",
+                "Compartirlo con la familia"
+              ],
+              "bonne": 2,
+              "explication": "Lo que es común se comparte: con montos y fechas por escrito, cada quien sabe lo que hace."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: las ceremonias",
+          "texte": "Una ceremonia o un fin de luto puede caer este fin de semana. Decide antes de ir el monto que das, según tu tabla, y lleva solo esa suma contigo.",
+          "phrase": "Participo hasta donde lo tengo previsto. Veamos quién más puede completar."
+        },
+        "dimanche": {
+          "question": "¿Mantuviste tu tope Familia este mes?",
+          "aide": "Si es así, anota lo que te ayudó; si no, anota en qué momento te pasaste y por qué."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: preparar tus tres frases",
+          "texte": "Vuelve a leer tus frases preparadas y quédate con las tres que más se parecen a ti. Escríbelas en tu teléfono y dilas una vez en voz alta. Esta semana, usa una en cuanto un pedido pase tu sobre Familia."
+        },
+        "mercredi": {
+          "conseil": "Un buen no tiene tres partes: reconocer a la persona, decir con claridad lo que no puedes hacer y proponer lo que sí puedes hacer. No hacen falta largas excusas. Una frase corta y tranquila basta.",
+          "quiz": [
+            {
+              "q": "¿Por qué preparar tus frases con calma?",
+              "options": [
+                "Para mostrar dureza con la familia",
+                "Para no gastar ni una sola vez",
+                "Para no decidir bajo la emoción"
+              ],
+              "bonne": 2,
+              "explication": "Una frase lista de antemano evita que cedas bajo la presión del momento."
+            },
+            {
+              "q": "Un primo insiste después de tu no. Tú dices:",
+              "options": [
+                "«Bueno, está bien, voy a conseguir el dinero»",
+                "«Te entiendo, mi respuesta sigue siendo la misma»",
+                "Cuelgas sin decir una sola palabra"
+              ],
+              "bonne": 1,
+              "explication": "Se rechaza el pedido, no a la persona: con calma, claro y sin cortar el lazo."
+            },
+            {
+              "q": "¿Qué puedes proponer cuando rechazas una suma?",
+              "options": [
+                "Lo que de verdad puedo hacer",
+                "Un préstamo que no puedo perder",
+                "Una promesa para más tarde"
+              ],
+              "bonne": 0,
+              "explication": "Proponer lo que de verdad puedes hacer muestra que sigues ahí para la persona, dentro de tus límites."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los pedidos cara a cara",
+          "texte": "Delante de otros, es más difícil decir no. Ten tu frase en mente antes de ir a una fiesta o a una visita familiar.",
+          "phrase": "No puedo darte todo, pero puedo poner un poco. Veamos juntos qué es posible."
+        },
+        "dimanche": {
+          "question": "¿Cuántas veces dijiste no con una de tus frases esta semana?",
+          "aide": "Anota cada no, la frase usada y lo que sentiste, aunque haya sido difícil."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: llegar a tres no",
+          "texte": "Cuenta los no que ya dijiste y busca llegar a tres antes del final de tu mes. Después de cada no, anota la reacción de la persona y la tuya. Si una frase cae mal, vuelve a escribirla con tus palabras."
+        },
+        "mercredi": {
+          "conseil": "Rechazar el pedido no es rechazar a la persona. Puedes mantener el lazo con una llamada, una visita o un consejo. El respeto en la forma cuenta tanto como la respuesta.",
+          "quiz": [
+            {
+              "q": "Después de tu no, te dicen que cambiaste. ¿La buena reacción?",
+              "options": [
+                "Mantener la calma y mi respuesta",
+                "Ceder para hacer las paces enseguida",
+                "Responder con un reproche más fuerte"
+              ],
+              "bonne": 0,
+              "explication": "Mantener la calma y la firmeza protege tu respuesta sin dañar la relación."
+            },
+            {
+              "q": "Una de tus frases cae mal cada vez. ¿Qué hacer?",
+              "options": [
+                "Dejarla y decir sí a todo",
+                "Gritarla más fuerte la próxima vez",
+                "Volver a escribirla con mis palabras"
+              ],
+              "bonne": 2,
+              "explication": "Una frase que se parece a ti suena más verdadera y se recibe mejor."
+            },
+            {
+              "q": "¿Qué te da un no bien dicho?",
+              "options": [
+                "Vergüenza delante de toda la familia",
+                "La fuerza de ayudar por mucho tiempo",
+                "Más dinero al final del mes"
+              ],
+              "bonne": 1,
+              "explication": "Decir no a un pedido suele ser decir sí a tu capacidad de ayudar por mucho tiempo."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la culpa",
+          "texte": "Después de un no, la culpa puede volver durante el fin de semana. Relee tus notas: tu no protege tu casa y tu capacidad de ayudar más adelante.",
+          "phrase": "Entiendo que mi respuesta te decepcione. Sigue siendo la misma, y no cambia en nada el cariño que te tengo."
+        },
+        "dimanche": {
+          "question": "¿Dijiste tus tres no con respeto este mes?",
+          "aide": "Relee tus notas: ¿qué frase funcionó mejor, y cuál quieres cambiar?"
+        }
+      }
+    ]
+  },
+  {
+    "mois": 4,
+    "theme": "Las deudas",
+    "intro": "Las deudas suelen pesar en silencio: un préstamo de un familiar, un adelanto de salario, un crédito de Mobile Money, una cuota de tontina atrasada. Este mes las pones todas por escrito y eliges por cuál empezar, sin tomar ningún crédito nuevo.",
+    "defis": [
+      {
+        "titre": "Hacer la lista de todas tus deudas",
+        "but": "Ver en un solo lugar todo lo que debes, a quién y cuánto.",
+        "etapes": [
+          "Escribe cada deuda en una línea: a quién, cuánto, desde cuándo.",
+          "Añade para cada una lo que pagas por mes y la fecha prometida, si la hay.",
+          "Haz el total, sin juzgarte: es tu punto de partida."
+        ]
+      },
+      {
+        "titre": "Elegir la primera deuda a pagar y fijar un monto por mes",
+        "but": "Empezar por una sola deuda, con un monto mensual que cabe en tu ingreso sin vaciar la Casa ni el Colchón.",
+        "etapes": [
+          "Elige una sola deuda: la que más te pesa o la que daña una relación.",
+          "Fija un monto por mes que puedas mantener, aunque sea pequeño, por ejemplo 5 000 FCFA.",
+          "Ve a ver a la persona o a la entidad y propón este plan de pagos con respeto, luego escribe el acuerdo."
+        ]
+      }
+    ],
+    "semaines": [
+      {
+        "lundi": {
+          "titre": "El reto de la semana: escribir todas tus deudas",
+          "texte": "Toma tu cuaderno o tu teléfono y escribe cada deuda, aunque sea pequeña: un familiar, una tienda, un crédito de Mobile Money, un adelanto de salario. Para cada una, anota a quién, cuánto y desde cuándo. Nada debe quedarse en tu cabeza."
+        },
+        "mercredi": {
+          "conseil": "Mientras una deuda se queda en tu cabeza, parece más pesada o se olvida. Escrita, se vuelve una cifra que puedes organizar. Una deuda de 2 000 FCFA en la tienda también cuenta.",
+          "quiz": [
+            {
+              "q": "¿Qué deudas hay que poner en tu lista?",
+              "options": [
+                "Solo las más grandes",
+                "Todas, incluso las pequeñas",
+                "Solo las del trabajo"
+              ],
+              "bonne": 1,
+              "explication": "Las deudas pequeñas se suman rápido: todas deben estar en la lista."
+            },
+            {
+              "q": "Para cada deuda, ¿qué anotar primero?",
+              "options": [
+                "El nombre de la persona y nada más",
+                "Una excusa por el atraso",
+                "A quién, cuánto, desde cuándo"
+              ],
+              "bonne": 2,
+              "explication": "Estos tres datos bastan para empezar a organizar el pago."
+            },
+            {
+              "q": "Descubres un total alto. ¿La buena actitud?",
+              "options": [
+                "Mirar la cifra sin juzgarme",
+                "Esconder la lista y olvidarlo todo",
+                "Tomar un crédito para pagarlo todo"
+              ],
+              "bonne": 0,
+              "explication": "El total es un punto de partida. Un crédito nuevo para pagar suele sumar una deuda más."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los pequeños créditos",
+          "texte": "El fin de semana es fácil comprar fiado en la tienda o pedir un pequeño adelanto. Esta semana, intenta no añadir ninguna línea nueva a tu lista.",
+          "phrase": "Gracias, pero esta vez prefiero no comprar fiado. Vuelvo cuando tenga el dinero."
+        },
+        "dimanche": {
+          "question": "¿Está completa tu lista de deudas?",
+          "aide": "Piensa en los últimos seis meses: tienda, familia, amigos, trabajo, Mobile Money, tontina."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: completar y sumar tu lista",
+          "texte": "Retoma tu lista y añade para cada deuda lo que ya pagas por mes y la fecha prometida, si la hay. Luego haz el total de todo lo que debes. Guarda esta cifra cerca de tus sobres."
+        },
+        "mercredi": {
+          "conseil": "Una deuda con un familiar sigue siendo una deuda, aunque la persona no la reclame. Anotarla es respetar a la persona y la relación. También sabrás mejor qué decir cuando se vean.",
+          "quiz": [
+            {
+              "q": "Un pariente te prestó dinero sin fijar fecha. ¿Qué haces?",
+              "options": [
+                "Lo olvido, ya que no dice nada",
+                "La borro de mi lista",
+                "La mantengo en mi lista"
+              ],
+              "bonne": 2,
+              "explication": "Aunque no tenga fecha, esta deuda existe: mantenerla escrita protege la relación."
+            },
+            {
+              "q": "¿Por qué hacer el total de tus deudas?",
+              "options": [
+                "Para ver dónde estoy de verdad",
+                "Para sentir culpa cada día",
+                "Para mostrarlo a toda la familia"
+              ],
+              "bonne": 0,
+              "explication": "El total da una visión clara, y una visión clara ayuda a decidir con calma."
+            },
+            {
+              "q": "Te ofrecen un préstamo nuevo para pagar tus deudas. ¿Buena idea?",
+              "options": [
+                "Sí, lo arregla todo de una vez",
+                "No, suele sumar otra deuda",
+                "Sí, si el monto es redondo"
+              ],
+              "bonne": 1,
+              "explication": "Pedir prestado para pagar solo cambia a quién le debes, y a menudo pagas más."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: las promesas",
+          "texte": "Cuando te cruzas con alguien a quien le debes dinero, es tentador prometer una fecha imposible. Este fin de semana, no prometas nada que tu lista no te permita cumplir.",
+          "phrase": "No he olvidado lo que te debo. Estoy preparando un plan y vuelvo a ti con una propuesta clara."
+        },
+        "dimanche": {
+          "question": "¿Cuál es hoy el total de tus deudas?",
+          "aide": "Suma todas las líneas y escribe la cifra al lado de tus sobres, sin juzgarte."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: elegir tu primera deuda",
+          "texte": "Relee tu lista y elige una sola deuda para empezar: la que más te pesa o la que daña una relación. Luego fija un monto por mes que quepa en tu ingreso sin vaciar el sobre Casa. Un monto pequeño que cumples vale más que un monto grande prometido."
+        },
+        "mercredi": {
+          "conseil": "Nunca tomes un crédito nuevo para pagar una deuda: solo cambias a quién le debes. Mantén también un pequeño depósito en tu Colchón. Sin él, el primer imprevisto te devuelve al préstamo.",
+          "quiz": [
+            {
+              "q": "¿Cómo elegir tu primera deuda?",
+              "options": [
+                "La que más me pesa",
+                "La del vecino más amable",
+                "Una al azar de la lista"
+              ],
+              "bonne": 0,
+              "explication": "Empezar por la deuda más pesada para ti trae alivio rápido."
+            },
+            {
+              "q": "¿Qué monto mensual fijar?",
+              "options": [
+                "Todo mi salario de una vez",
+                "Un monto que pueda mantener",
+                "Nada hasta tenerlo todo"
+              ],
+              "bonne": 1,
+              "explication": "Un monto realista, mantenido cada mes, te hace avanzar sin poner la casa en peligro."
+            },
+            {
+              "q": "Mientras pagas, ¿qué hacer con el Colchón?",
+              "options": [
+                "Vaciarlo para ir más rápido",
+                "Olvidarlo hasta el final",
+                "Seguir con un depósito pequeño"
+              ],
+              "bonne": 2,
+              "explication": "Sin Colchón, el primer imprevisto te empuja a pedir prestado otra vez."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los gastos de diversión",
+          "texte": "Una salida o una compra de fin de semana puede comerse el monto previsto para tu deuda. Aparta ese monto en cuanto llega tu ingreso, como un sobre aparte.",
+          "phrase": "Este fin de semana no salgo, tengo un compromiso que cumplir. Nos vemos otra vez."
+        },
+        "dimanche": {
+          "question": "¿Qué deuda elegiste, y qué monto por mes?",
+          "aide": "Escribe la deuda, el monto y el momento de tu mes en que lo apartas."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: proponer tu plan de pagos",
+          "texte": "Ve a ver a la persona o a la entidad a quien debes, o llama, y propón tu monto por mes con una fecha. Habla con calma, reconoce la deuda y di lo que de verdad puedes hacer. Escribe el acuerdo, aunque sea con un simple mensaje."
+        },
+        "mercredi": {
+          "conseil": "Negociar no es huir de la deuda. Es mostrar que la tomas en serio. Un acuerdo escrito, con un monto y una fecha, protege a las dos partes.",
+          "quiz": [
+            {
+              "q": "¿Cómo empezar la conversación con la persona a quien debes?",
+              "options": [
+                "Evitando el tema lo más posible",
+                "Reconociendo la deuda con calma",
+                "Prometiendo todo para esta semana"
+              ],
+              "bonne": 1,
+              "explication": "Reconocer la deuda con calma da confianza a la persona para escuchar tu propuesta."
+            },
+            {
+              "q": "La persona rechaza tu monto. ¿Qué hacer?",
+              "options": [
+                "Escuchar y proponer otro plan realista",
+                "Prometer un monto que no puedo cumplir",
+                "Tomar un crédito para pagarle de una vez"
+              ],
+              "bonne": 0,
+              "explication": "Se busca juntos un acuerdo que se pueda cumplir, sin promesas imposibles ni créditos nuevos."
+            },
+            {
+              "q": "¿Por qué escribir el acuerdo?",
+              "options": [
+                "Para cambiarlo después sin decir nada",
+                "Para olvidarlo una vez firmado",
+                "Para que cada quien sepa qué y cuándo"
+              ],
+              "bonne": 2,
+              "explication": "Un acuerdo escrito evita malentendidos: cada quien conoce el monto y la fecha."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los nuevos pedidos de préstamo",
+          "texte": "Mientras pagas, alguien puede pedirte a su vez que le prestes. Recuerda: nunca se presta el dinero que uno necesita.",
+          "phrase": "Ahora estoy pagando mis propias deudas y no puedo prestar. Si más adelante puedo dar un poco, te lo diré."
+        },
+        "dimanche": {
+          "question": "¿Propusiste tu plan de pagos, y qué respondió la persona?",
+          "aide": "Anota el acuerdo o la respuesta, y luego la fecha del primer pago en tu seguimiento."
+        }
+      }
+    ]
+  },
+  {
+    "mois": 5,
+    "theme": "Los padres",
+    "intro": "Las necesidades de los padres vuelven cada mes y a menudo pesan sobre una sola persona entre los hermanos. Este mes organizas el reparto con tus hermanos y hermanas, y luego preparas una pequeña reserva para sus gastos de salud.",
+    "defis": [
+      {
+        "titre": "Organizar el reparto de los gastos de los padres entre hermanos",
+        "but": "Pasar de una carga que lleva una sola persona a un reparto por escrito, con montos y fechas.",
+        "etapes": [
+          "Hacer la lista, con cifras, de lo que cuestan los padres cada mes.",
+          "Reunir a los hermanos y decidir por escrito quién paga qué, cuánto y en qué fecha.",
+          "Hacer un primer balance después de un mes y ajustar sin reproches."
+        ]
+      },
+      {
+        "titre": "Preparar una reserva de salud para los padres",
+        "but": "Tener un pequeño monto apartado para los gastos de salud de los padres, con reglas claras sobre su uso.",
+        "etapes": [
+          "Elegir dónde guardar la reserva, aparte de tus otros sobres.",
+          "Fijar con los hermanos un pequeño monto para aportar cada mes.",
+          "Escribir juntos para qué sirve la reserva, quién la libera y cómo se informa a cada quien."
+        ]
+      }
+    ],
+    "semaines": [
+      {
+        "lundi": {
+          "titre": "El reto de la semana: poner cifras a los gastos de los padres",
+          "texte": "Esta semana, anota todo lo que cuestan tus padres en un mes: comida, facturas, transporte, salud, visitas. Al lado de cada línea, escribe quién la paga hoy. Esta tabla será la base de la conversación con tus hermanos."
+        },
+        "mercredi": {
+          "conseil": "Anota montos reales, aunque sean aproximados, en lugar de impresiones. Una cifra sobre la mesa evita los «siempre soy yo quien paga». La conversación se vuelve organización, no reproche.",
+          "quiz": [
+            {
+              "q": "¿Por qué poner cifras a los gastos de los padres antes de hablar con tus hermanos?",
+              "options": [
+                "Para mostrar que das más que los demás",
+                "Para que la conversación parta de hechos compartidos",
+                "Para pedir a los padres que gasten menos"
+              ],
+              "bonne": 1,
+              "explication": "Con cifras, los hermanos se organizan en lugar de juzgarse."
+            },
+            {
+              "q": "Un gasto pequeño de los padres vuelve cada mes. ¿Cómo anotarlo?",
+              "options": [
+                "Con su monto habitual por mes",
+                "Solo cuando se vuelve muy alto",
+                "No anotarlo, es muy pequeño"
+              ],
+              "bonne": 0,
+              "explication": "Los gastos pequeños y regulares suelen pesar más que los gastos grandes y raros."
+            },
+            {
+              "q": "¿Quién debe ver la tabla de gastos de los padres?",
+              "options": [
+                "Solo tú, para evitar peleas en la familia",
+                "Los vecinos, para tener su opinión",
+                "Los hermanos y hermanas que van a compartir"
+              ],
+              "bonne": 2,
+              "explication": "El reparto se prepara con quienes van a compartir."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los pedidos en nombre de los padres",
+          "texte": "Este fin de semana alguien puede pedirte dinero «para papá» o «para mamá». Antes de pagar, mira si esa necesidad ya está en tu tabla, y anótala si no está.",
+          "phrase": "Quiero que a los padres no les falte nada, así que anoto esta necesidad y la ponemos en el reparto entre hermanos."
+        },
+        "dimanche": {
+          "question": "¿Cuánto cuestan tus padres por mes, y qué parte cargas tú hoy?",
+          "aide": "Suma las líneas de tu tabla y marca con un círculo las que pagas sin ayuda."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: la reunión de hermanos sobre los padres",
+          "texte": "Esta semana, propón un momento a tus hermanos, en llamada de WhatsApp o en persona, con tu tabla de gastos. Durante la reunión, escribe quién paga qué, cuánto y en qué fecha. Luego envía el resumen escrito al grupo."
+        },
+        "mercredi": {
+          "conseil": "Cada quien participa según sus medios: un monto fijo, un gasto concreto, o tiempo para las visitas y los mandados. La ayuda en tiempo también cuenta, siempre que esté escrita. Fija también la fecha del próximo balance.",
+          "quiz": [
+            {
+              "q": "¿Qué decisión de hermanos tiene más posibilidades de cumplirse?",
+              "options": [
+                "«Cada quien envía 10 000 FCFA en fecha fija»",
+                "«Todo el mundo tiene que hacer un esfuerzo»",
+                "«Ya veremos según lo que haga falta»"
+              ],
+              "bonne": 0,
+              "explication": "Un reparto funciona cuando está escrito, con montos y fechas."
+            },
+            {
+              "q": "Un hermano o una hermana no tiene dinero ahora. ¿Qué proponerle?",
+              "options": [
+                "Sacarle de las decisiones entre hermanos",
+                "Pagar su parte en silencio, cada mes",
+                "Una ayuda en tiempo: visitas o mandados"
+              ],
+              "bonne": 2,
+              "explication": "Cada quien ayuda según sus medios, y el tiempo dado también cuenta."
+            },
+            {
+              "q": "Después de la reunión, ¿qué haces con las decisiones?",
+              "options": [
+                "Las guardas en la cabeza",
+                "Las escribes en el grupo",
+                "Se las dices solo a los padres"
+              ],
+              "bonne": 1,
+              "explication": "Una decisión escrita se puede verificar; una decisión dicha de palabra se olvida."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la vuelta a los viejos hábitos",
+          "texte": "Después de la reunión, la tentación de pagarlo todo tú a la primera necesidad es grande. Si un gasto está previsto en el reparto, deja que lo pague la persona a quien le toca.",
+          "phrase": "Decidimos juntos que este gasto te toca a ti, así que te dejo pagarlo y yo me ocupo de mi parte."
+        },
+        "dimanche": {
+          "question": "¿Qué decisiones tomaron los hermanos, y está fijada la fecha del próximo balance?",
+          "aide": "Relee el resumen escrito y verifica que cada línea tiene un nombre, un monto y una fecha."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: abrir la reserva de salud de los padres",
+          "texte": "Esta semana, elige dónde guardar la reserva de salud: una cuenta de Mobile Money aparte, un sobre o una tontina. No se mezcla ni con tu Colchón ni con el dinero de la casa. Haz un primer depósito, aunque sea pequeño, por ejemplo 2 000 FCFA."
+        },
+        "mercredi": {
+          "conseil": "Esta reserva sirve para pagar los gastos de salud de los padres cuando llegan, sin salir corriendo a buscar dinero. No reemplaza la opinión de un profesional de la salud: solo te evita decidir en pánico. El monto cuenta menos que la regularidad.",
+          "quiz": [
+            {
+              "q": "¿Por qué guardar la reserva de salud aparte?",
+              "options": [
+                "Para poder gastarla más fácil",
+                "Para esconderla de los demás hermanos",
+                "Para saber lo que hay disponible"
+              ],
+              "bonne": 2,
+              "explication": "El dinero separado se ve y se cuenta; mezclado, desaparece en los gastos del día."
+            },
+            {
+              "q": "¿De qué sobre sacas tu parte para la reserva de salud?",
+              "options": [
+                "El sobre Casa",
+                "El sobre Familia",
+                "Tu Colchón de seguridad"
+              ],
+              "bonne": 1,
+              "explication": "Los gastos de los padres forman parte del sobre Familia, con su tope; el Colchón protege tu casa."
+            },
+            {
+              "q": "¿Cuál es el buen primer depósito?",
+              "options": [
+                "Un monto pequeño que puedes mantener",
+                "Un monto grande de una vez, y luego nada",
+                "Nada hasta que suba el salario"
+              ],
+              "bonne": 0,
+              "explication": "La regularidad construye la reserva, no un gran gesto aislado."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la reserva no es una caja abierta",
+          "texte": "Este fin de semana pueden pedirte usar la reserva para otra cosa: una fiesta, un viaje, un apuro. Recuerda que tiene un solo uso: la salud de los padres.",
+          "phrase": "Este dinero está reservado para la salud de los padres, no lo toco para otra cosa, pero podemos buscar juntos otra solución."
+        },
+        "dimanche": {
+          "question": "¿Dónde está la reserva de salud, y cuánto pusiste en ella esta semana?",
+          "aide": "Anota el monto depositado y el lugar donde está guardado, para encontrarlo sin buscar."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: escribir las reglas de la reserva de salud",
+          "texte": "Esta semana, propón a tus hermanos que cada quien aporte un pequeño monto cada mes a la reserva. Escriban juntos tres reglas: para qué sirve, quién puede liberarla y cómo se informa a cada quien cuando se usa."
+        },
+        "mercredi": {
+          "conseil": "Designa a una persona que guarda la reserva y a otra que puede verificar el saldo. Guarda los recibos de cada gasto y compártelos en el grupo. La confianza aguanta mejor cuando todo está a la vista.",
+          "quiz": [
+            {
+              "q": "Uno de los padres tiene un gasto de salud. ¿Quién decide usar la reserva?",
+              "options": [
+                "El primero que llama, sin avisar a nadie",
+                "La persona designada según sus reglas",
+                "Nadie, se espera la próxima reunión"
+              ],
+              "bonne": 1,
+              "explication": "Las reglas escritas de antemano evitan decidir en la urgencia y la pelea."
+            },
+            {
+              "q": "Después de un gasto pagado con la reserva, ¿qué haces?",
+              "options": [
+                "Solo se lo cuentas a tus padres",
+                "Devuelves el dinero sin decir nada",
+                "Muestras el recibo a tus hermanos"
+              ],
+              "bonne": 2,
+              "explication": "Un gasto a la vista mantiene la confianza de todos."
+            },
+            {
+              "q": "¿La reserva de salud y el Colchón son lo mismo?",
+              "options": [
+                "No, el Colchón protege tu casa",
+                "Sí, se puede mezclar todo",
+                "Sí, pero solo si hace falta"
+              ],
+              "bonne": 0,
+              "explication": "El Colchón protege tu casa; la reserva de salud es para los padres y se comparte con los hermanos."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la urgencia que hace olvidarlo todo",
+          "texte": "Si llega un gasto de salud este fin de semana, aplica las reglas escritas antes de sacar tu propio dinero. Avisa a tus hermanos en el grupo, aunque sea con un mensaje corto.",
+          "phrase": "Uso la reserva como lo decidimos, y envío el recibo al grupo para que todos estén al tanto."
+        },
+        "dimanche": {
+          "question": "¿Están escritas las reglas de la reserva de salud y las conocen todos los hermanos?",
+          "aide": "Verifica que cada quien recibió las tres reglas y sabe cuánto aportar cada mes."
+        }
+      }
+    ]
+  },
+  {
+    "mois": 6,
+    "theme": "Las ceremonias",
+    "intro": "Duelos, bodas, dotes y fines de luto suelen llegar sin avisar y vacían rápido el sobre Familia. Este mes revisas tu tabla con calma y luego preparas de antemano las ceremonias que ya conoces.",
+    "defis": [
+      {
+        "titre": "Revisar tu tabla para los duelos y las ceremonias",
+        "but": "Actualizar, con calma, tu monto habitual y tu máximo absoluto para cada tipo de ceremonia.",
+        "etapes": [
+          "Mirar lo que de verdad diste para las ceremonias en los últimos meses.",
+          "Ajustar tu monto habitual y tu máximo absoluto para cada línea de tu tabla.",
+          "Preparar tus frases para anunciar lo que das, sin largas justificaciones."
+        ]
+      },
+      {
+        "titre": "Prever las bodas y las dotes del año",
+        "but": "Hacer la lista de las bodas y dotes anunciadas para los próximos doce meses y apartar un poco cada mes.",
+        "etapes": [
+          "Hacer la lista de las bodas y dotes ya anunciadas o probables.",
+          "Fijar para cada una tu aporte según tu tabla.",
+          "Dividir el total en montos pequeños para apartar cada mes."
+        ]
+      }
+    ],
+    "semaines": [
+      {
+        "lundi": {
+          "titre": "El reto de la semana: revisar lo que diste",
+          "texte": "Esta semana, busca en tus notas o en tus mensajes de Mobile Money lo que diste para duelos y ceremonias en los últimos meses. Compara con tu tabla: ¿mantuviste tus montos o te pasaste? Anota las diferencias sin juzgarte."
+        },
+        "mercredi": {
+          "conseil": "Una tabla se revisa con calma, nunca el día de una ceremonia. Si a menudo pasaste tu máximo, quizá la tabla era demasiado baja, o la presión demasiado fuerte. Las dos cosas se corrigen.",
+          "quiz": [
+            {
+              "q": "¿Cuál es el buen momento para revisar tu tabla?",
+              "options": [
+                "El mismo día, delante de toda la familia",
+                "Cuando llama la familia en duelo",
+                "Con calma, en la cita del domingo"
+              ],
+              "bonne": 2,
+              "explication": "Decidir antes, no durante: delante de la familia reunida, la emoción decide por ti."
+            },
+            {
+              "q": "Pasaste tu máximo tres veces. ¿Qué haces?",
+              "options": [
+                "Buscas por qué y ajustas la tabla",
+                "Abandonas la tabla, ya no sirve de nada",
+                "Pides prestado para mantener tus montos"
+              ],
+              "bonne": 0,
+              "explication": "Una tabla que se pasó se corrige; sigue siendo tu referencia para la próxima vez."
+            },
+            {
+              "q": "Una tabla de ceremonias es:",
+              "options": [
+                "Una lista de personas a las que ya no ayudar",
+                "Un monto habitual y un máximo",
+                "Una promesa de dar en todas las ceremonias"
+              ],
+              "bonne": 1,
+              "explication": "Para cada tipo de ceremonia, fijas tu monto habitual y tu máximo absoluto."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la ceremonia imprevista",
+          "texte": "Un duelo o una fiesta puede caer este fin de semana. Antes de salir, mira tu tabla y prepara el dinero previsto, no más.",
+          "phrase": "Estoy con ustedes de todo corazón, y aquí está mi aporte: es lo que puedo dar hoy."
+        },
+        "dimanche": {
+          "question": "En las últimas ceremonias, ¿mantuviste tu tabla, y si no, por qué?",
+          "aide": "Anota para cada ceremonia el monto previsto, el monto dado y lo que te hizo cambiar."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: actualizar tu tabla",
+          "texte": "Esta semana, retoma cada línea de tu tabla: duelo de un familiar cercano, de la familia extendida, de un colega o de un amigo, boda, fin de luto. Vuelve a fijar tu monto habitual y tu máximo absoluto, sin salir del tope del sobre Familia."
+        },
+        "mercredi": {
+          "conseil": "Tu tabla también puede prever una ayuda en especie o en tiempo: cocinar, transportar, recibir. No es dar menos, es dar de otra forma. Anota estas opciones al lado de los montos.",
+          "quiz": [
+            {
+              "q": "¿Dentro de qué límite debe caber tu tabla?",
+              "options": [
+                "Lo que dan los demás invitados ese día",
+                "El tope del sobre Familia",
+                "El dinero del Colchón si hace falta"
+              ],
+              "bonne": 1,
+              "explication": "Las ceremonias se pagan con el sobre Familia, y cuando está vacío, está vacío."
+            },
+            {
+              "q": "No puedes dar dinero para un duelo. ¿Qué puedes proponer?",
+              "options": [
+                "Nada, simplemente evitas ir",
+                "Un crédito rápido para hacer como los demás",
+                "Tu ayuda para cocinar o recibir"
+              ],
+              "bonne": 2,
+              "explication": "Tu presencia y tu ayuda cuentan, y nunca se pide prestado para dar."
+            },
+            {
+              "q": "¿Dónde guardas tu tabla actualizada?",
+              "options": [
+                "Donde la vuelvas a ver a menudo",
+                "En tu cabeza, sin escribirla nunca",
+                "En casa de una amistad, que la guarda por ti"
+              ],
+              "bonne": 0,
+              "explication": "Una tabla escrita y visible te ayuda a decidir rápido, sin dejarte llevar."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la presión del grupo",
+          "texte": "Durante una ceremonia, a veces se anuncian en voz alta los montos de cada quien. Decide antes de salir lo que das, y mantente en tu tabla aunque otros den más.",
+          "phrase": "Cada quien da según sus medios, aquí está mi parte, y sigo disponible para ayudar en el lugar."
+        },
+        "dimanche": {
+          "question": "¿Está escrita tu nueva tabla, con un monto habitual y un máximo para cada línea?",
+          "aide": "Verifica que el total posible no salga del tope de tu sobre Familia."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: la lista de bodas y dotes",
+          "texte": "Esta semana, haz la lista de las bodas y dotes ya anunciadas o muy probables en los próximos doce meses: familia cercana, familia extendida, amistades. Para cada una, anota tu lazo con la persona y la fecha prevista si la conoces."
+        },
+        "mercredi": {
+          "conseil": "Una dote o una boda suele anunciarse con mucha anticipación. Ese tiempo es tu oportunidad: un monto grande pagado de una vez se vuelve montos pequeños apartados cada mes. Pide las fechas en cuanto se hable de ello.",
+          "quiz": [
+            {
+              "q": "¿Por qué hacer la lista de bodas y dotes de antemano?",
+              "options": [
+                "Para repartir el esfuerzo en varios meses",
+                "Para saber a quién decir no sin pensar",
+                "Para comparar lo que da cada primo"
+              ],
+              "bonne": 0,
+              "explication": "Lo previsto se prepara en montos pequeños; lo que llega de golpe se paga en pánico."
+            },
+            {
+              "q": "Se anuncia una ceremonia, pero sin fecha. ¿Qué haces?",
+              "options": [
+                "Esperas a que te llamen",
+                "La ignoras hasta el último día",
+                "La anotas y pides la fecha"
+              ],
+              "bonne": 2,
+              "explication": "Una fecha conocida pronto te deja tiempo para apartar dinero."
+            },
+            {
+              "q": "En tu lista, ¿qué anotas para cada ceremonia?",
+              "options": [
+                "La ropa que llevarás ese día",
+                "Tu lazo y tu parte prevista",
+                "El nombre del servicio de comida y del lugar"
+              ],
+              "bonne": 1,
+              "explication": "Tu lazo con la persona ayuda a ubicar la ceremonia en tu tabla."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: los anuncios en familia",
+          "texte": "En los encuentros familiares se habla a menudo de las próximas bodas y dotes. Escucha, anota lo que te enteras, pero no prometas ningún monto en el momento.",
+          "phrase": "Felicidades, es una linda noticia; miro lo que puedo prever y vuelvo a ustedes con mi parte."
+        },
+        "dimanche": {
+          "question": "¿Cuántas bodas y dotes anotaste para los próximos doce meses?",
+          "aide": "Cuenta las líneas de tu lista y marca con un círculo las que ya tienen fecha."
+        }
+      },
+      {
+        "lundi": {
+          "titre": "El reto de la semana: el monto pequeño de cada mes",
+          "texte": "Esta semana, fija tu aporte para cada ceremonia de tu lista, según tu tabla. Suma todo y luego divídelo en montos pequeños para apartar cada mes en el sobre Familia. Por ejemplo, 60 000 FCFA en 12 meses son 5 000 FCFA por mes."
+        },
+        "mercredi": {
+          "conseil": "Si el total pasa tu tope Familia, no saques la diferencia de la Casa. Mejor elige: aportar menos, ayudar de otra forma, o hacer un aporte común con tus hermanos. Una ceremonia en la familia cercana se puede preparar juntos.",
+          "quiz": [
+            {
+              "q": "Prevés 60 000 FCFA de ceremonias en 12 meses. ¿Cuánto apartar cada mes?",
+              "options": [
+                "6 000 FCFA",
+                "5 000 FCFA",
+                "12 000 FCFA"
+              ],
+              "bonne": 1,
+              "explication": "60 000 dividido entre 12 da 5 000 FCFA por mes, en este ejemplo."
+            },
+            {
+              "q": "El total de las ceremonias pasa tu tope Familia. ¿La mejor respuesta?",
+              "options": [
+                "Ajustar tu parte o ayudar de otra forma",
+                "Sacar la diferencia de la Casa",
+                "Pedir un crédito para cubrirlo todo"
+              ],
+              "bonne": 0,
+              "explication": "La Casa sigue teniendo prioridad, y nunca se pide prestado para dar."
+            },
+            {
+              "q": "¿Dónde guardar el dinero apartado para las ceremonias?",
+              "options": [
+                "En tu Colchón de seguridad",
+                "Con el dinero de la casa",
+                "En el sobre Familia"
+              ],
+              "bonne": 2,
+              "explication": "Las ceremonias corresponden al sobre Familia; el Colchón queda para los imprevistos de tu casa."
+            }
+          ]
+        },
+        "vendredi": {
+          "titre": "La alerta del fin de semana: la cuota de último minuto",
+          "texte": "Este fin de semana pueden pedirte que aportes enseguida para una boda o una dote. Si la ceremonia está en tu lista, da lo previsto; si no, tómate el tiempo de ubicarla en tu tabla.",
+          "phrase": "Aporto como lo tenía previsto, y no puedo ir más allá de este monto."
+        },
+        "dimanche": {
+          "question": "¿Cuánto apartas cada mes para las ceremonias previstas, y dónde?",
+          "aide": "Anota el monto mensual y verifica que cabe en el tope de tu sobre Familia."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1364 @@
+[
+ {
+  "mois": 1,
+  "theme": "A fresh, solid start",
+  "intro": "Your 30-day journey is done: it's the right time to look at what you really spent and see where your money went. This month, you review your spending without judging yourself, then you put money back into your cushion so you can move forward with more peace of mind.",
+  "defis": [
+   {
+    "titre": "Review your spending from the past month",
+    "but": "See clearly where your money went over the last 30 days, envelope by envelope.",
+    "etapes": [
+     "Gather your records: Mobile Money history, notebook, receipts, payment messages.",
+     "Put each expense into one of the 5 envelopes: Home, Family, Cushion, Bridge to tomorrow, You.",
+     "Compare with the amounts you had planned and write down the 2 biggest gaps."
+    ]
+   },
+   {
+    "titre": "Fill your cushion again",
+    "but": "Put money back into your safety savings, little by little, without using it for anything else.",
+    "etapes": [
+     "Check how much is in your cushion today and how much is missing to cover one month of home expenses.",
+     "Set a small amount to deposit each time money comes in, for example 2,000 or 5,000 FCFA.",
+     "Make your deposit the day the money arrives, before any other spending, and record it in the app."
+    ]
+   }
+  ],
+  "semaines": [
+   {
+    "lundi": {
+     "titre": "This week's challenge: gather all your records",
+     "texte": "This week, you collect everything that shows your spending over the last 30 days: Mobile Money history, receipts, notebook, messages. Don't sort anything yet, just gather. Ten minutes a day is enough."
+    },
+    "mercredi": {
+     "conseil": "Your Mobile Money history is often your best memory. Scroll through the transactions one by one and write down the ones you had forgotten. This is not a trial, it's a snapshot.",
+     "quiz": [
+      {
+       "q": "Why review last month's spending?",
+       "options": [
+        "To see where the money really goes",
+        "To blame yourself for past mistakes",
+        "To earn the right to spend more"
+       ],
+       "bonne": 0,
+       "explication": "The review helps you see clearly, not judge yourself: it's the basis for better decisions."
+      },
+      {
+       "q": "A 500 FCFA expense isn't written down anywhere. What do you do?",
+       "options": [
+        "I forget it, it's too small",
+        "I count it twice",
+        "I write it down with the others"
+       ],
+       "bonne": 2,
+       "explication": "Small amounts that repeat end up weighing a lot: they count too."
+      },
+      {
+       "q": "Where can you find your month's spending fastest?",
+       "options": [
+        "In your relatives' memories",
+        "In your Mobile Money history",
+        "In an old statement from a year ago"
+       ],
+       "bonne": 1,
+       "explication": "The history keeps a record of every transfer and every payment."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: keep your receipts",
+     "texte": "On weekends, small expenses pile up: outings, transport, contributions, gifts. Keep every receipt or write down every amount the same evening so nothing gets lost.",
+     "phrase": "I'm doing my accounts right now, so I'll tell you what I can give once I've finished."
+    },
+    "dimanche": {
+     "question": "Have I gathered all the records of my spending over the last 30 days?",
+     "aide": "List what is still missing and where you can find it."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: put each expense in its envelope",
+     "texte": "This week, you take your records and put each expense into one of the 5 envelopes. Then you compare with what you had planned. Write down the 2 biggest gaps."
+    },
+    "mercredi": {
+     "conseil": "When an expense could fit in two envelopes, choose the one that best explains why you spent it. A cousin's phone credit goes in the Family envelope, not in Home. Honest sorting makes your review useful.",
+     "quiz": [
+      {
+       "q": "You paid for your aunt's medicine. Which envelope?",
+       "options": [
+        "Bridge to tomorrow",
+        "Family",
+        "Cushion"
+       ],
+       "bonne": 1,
+       "explication": "Help for the extended family goes in the Family envelope, with its limit."
+      },
+      {
+       "q": "Your Family envelope went over what you had planned. What do you do?",
+       "options": [
+        "I look for what made it go up",
+        "I delete this Family envelope",
+        "I act as if nothing happened"
+       ],
+       "bonne": 0,
+       "explication": "Understanding the cause of a gap helps you adjust your limit or the way you respond."
+      },
+      {
+       "q": "Which envelope comes first?",
+       "options": [
+        "You",
+        "Family",
+        "Home"
+       ],
+       "bonne": 2,
+       "explication": "Home comes first: rent, food, water, electricity, transport, school fees."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: check your Family envelope",
+     "texte": "Before a ceremony or a visit, check how much is left in your Family envelope. If it's almost empty, your grid for funerals and ceremonies decides for you.",
+     "phrase": "My Family envelope for this month is almost empty. I can give this small amount today, no more."
+    },
+    "dimanche": {
+     "question": "What are the 2 biggest gaps between what I planned and what I spent?",
+     "aide": "For each gap, write one reason and one small thing to change next month."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: set your cushion deposit",
+     "texte": "This week, you check how much is in your cushion and how much is missing to cover one month of home expenses. Then you set a small amount to deposit each time money comes in, for example 2,000 FCFA."
+    },
+    "mercredi": {
+     "conseil": "A small regular deposit is better than a big deposit that never comes. Choose an amount you can keep up even in a hard month. You can raise it later.",
+     "quiz": [
+      {
+       "q": "What is the cushion's first goal?",
+       "options": [
+        "A year's salary right away",
+        "One month of home expenses",
+        "The budget for ceremonies"
+       ],
+       "bonne": 1,
+       "explication": "First you aim for one month of home expenses, then three months."
+      },
+      {
+       "q": "Your income is irregular. How do you fill your cushion?",
+       "options": [
+        "A small deposit each time money comes",
+        "Wait for a very good month to do it",
+        "Borrow to fill it quickly"
+       ],
+       "bonne": 0,
+       "explication": "A small deposit each time money arrives builds the habit, even when amounts vary."
+      },
+      {
+       "q": "Where should you keep the cushion money?",
+       "options": [
+        "With the home money",
+        "In your everyday wallet",
+        "In a separate place"
+       ],
+       "bonne": 2,
+       "explication": "The cushion stays separate so it doesn't get spent without thinking."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: protect your cushion",
+     "texte": "An urgent request may come this weekend. Remember that the cushion is for real emergencies at home, not for outings or contributions.",
+     "phrase": "This money is set aside for emergencies at home. I can't touch it, but I can help you look for another solution."
+    },
+    "dimanche": {
+     "question": "What amount have I decided to put in my cushion each time money comes in?",
+     "aide": "Write down the amount and the day you will make your next deposit."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: deposit first",
+     "texte": "This week, as soon as money comes in, you make your cushion deposit before any other spending. Then you record it in the app. That's the rule: pay yourself first."
+    },
+    "mercredi": {
+     "conseil": "Make your deposit the same day the money arrives, or it goes somewhere else. A separate Mobile Money account or a sealed envelope helps you leave it alone. Each recorded deposit shows you that you're moving forward.",
+     "quiz": [
+      {
+       "q": "Your salary comes in. What do you do first?",
+       "options": [
+        "I pay for the planned outings",
+        "I answer the requests I received",
+        "I deposit into the cushion"
+       ],
+       "bonne": 2,
+       "explication": "Pay yourself first: what waits for the end of the month almost never stays."
+      },
+      {
+       "q": "You had to use part of the cushion for a real emergency. What next?",
+       "options": [
+        "I start filling it again",
+        "I give up on saving",
+        "I fill it with a loan"
+       ],
+       "bonne": 0,
+       "explication": "The cushion is there to be used: you fill it again, little by little."
+      },
+      {
+       "q": "What is your cushion mainly for?",
+       "options": [
+        "Buying a new phone",
+        "Facing something unexpected",
+        "Paying contributions"
+       ],
+       "bonne": 1,
+       "explication": "It's your safety savings, and also your freedom to say no."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: don't lend the cushion money",
+     "texte": "Someone may ask you for a loan this weekend. If you can't afford to lose this money, you can't afford to lend it.",
+     "phrase": "I don't give loans anymore, because this money protects me in an emergency. If I can give a little, I'll tell you."
+    },
+    "dimanche": {
+     "question": "How much have I deposited in my cushion this month, and what is my next step?",
+     "aide": "Compare with one month of home expenses and write down the next small step."
+    }
+   }
+  ]
+ },
+ {
+  "mois": 2,
+  "theme": "Make your salary last to the end of the month",
+  "intro": "You now know where your money goes; this month, you learn to make it last until the end. You keep your 5 envelopes for 30 full days, then you spot the small leaks that quietly empty your wallet.",
+  "defis": [
+   {
+    "titre": "Keep the 5 envelopes for a full month",
+    "but": "Stick to your 5 envelopes from the first to the last day of the month, without taking from one to fill another.",
+    "etapes": [
+     "The day your income arrives, split it right away into 5 envelopes with written amounts.",
+     "Before each expense, ask yourself which envelope it comes from and what is left in it.",
+     "Every Sunday, write down what is left in each envelope and adjust your spending for the week."
+    ]
+   },
+   {
+    "titre": "Find and cut 3 small money leaks",
+    "but": "Find 3 small expenses that come back often and reduce or stop them.",
+    "etapes": [
+     "For one week, write down all your small expenses, even 200 or 500 FCFA.",
+     "Circle the 3 that come back most often and work out what they cost in a month.",
+     "For each one, choose a simple rule: reduce, replace or stop, then put the money you keep into the Cushion or the Bridge to tomorrow."
+    ]
+   }
+  ],
+  "semaines": [
+   {
+    "lundi": {
+     "titre": "This week's challenge: split your income the same day",
+     "texte": "This week, as soon as your income arrives, you split it into 5 envelopes with written amounts. Home first, then Family, Cushion, Bridge to tomorrow and You. Write the 5 amounts where you will see them often."
+    },
+    "mercredi": {
+     "conseil": "Before you pay, ask yourself one question: which envelope does this money come from? If the answer isn't clear, wait one day before paying. This short pause prevents many purchases you would regret.",
+     "quiz": [
+      {
+       "q": "When should you split your income into envelopes?",
+       "options": [
+        "At the end of the month",
+        "The day it arrives",
+        "When there's little left"
+       ],
+       "bonne": 1,
+       "explication": "Every franc gets its place before the first expense."
+      },
+      {
+       "q": "The Home envelope is empty on day 20. What do you do?",
+       "options": [
+        "I look for why and adjust",
+        "I take from the Cushion to go out",
+        "I stop writing down my expenses"
+       ],
+       "bonne": 0,
+       "explication": "Going over shows that an amount needs another look, not that the method doesn't work."
+      },
+      {
+       "q": "The envelope percentages are:",
+       "options": [
+        "Rules that can never change",
+        "The same for everyone",
+        "Guides to adapt to your life"
+       ],
+       "bonne": 2,
+       "explication": "With a small income, Home can go up to 60 or 80 %: you start from the guides and adjust."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: outings come from the You envelope",
+     "texte": "An outing with friends this weekend is paid from the You envelope, not from Home. Check what is left in it before you go.",
+     "phrase": "I'd love to come, but I'm keeping a small budget this month. Can we pick a simple place?"
+    },
+    "dimanche": {
+     "question": "Did I split my income into 5 envelopes the same day it arrived?",
+     "aide": "If not, write down what stopped you and when you will do it."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: hold on until the last day",
+     "texte": "This week, you follow what is left in each envelope so you reach the end of the month. If an envelope goes down too fast, you slow down that spending. You don't take from another envelope to refill it."
+    },
+    "mercredi": {
+     "conseil": "Divide what is left in the Home envelope by the number of days left. You get your daily budget, easy to follow. For example, 30,000 FCFA for 10 days makes 3,000 FCFA a day.",
+     "quiz": [
+      {
+       "q": "There are 20,000 FCFA left in the Home envelope for 10 days. Your daily budget?",
+       "options": [
+        "1,000 FCFA",
+        "5,000 FCFA",
+        "2,000 FCFA"
+       ],
+       "bonne": 2,
+       "explication": "20,000 divided by 10 days gives 2,000 FCFA a day."
+      },
+      {
+       "q": "Your Family envelope is empty and a cousin asks for help. What do you do?",
+       "options": [
+        "I take from the Home envelope",
+        "I tell them it's empty",
+        "I take a loan to help"
+       ],
+       "bonne": 1,
+       "explication": "When the Family envelope is empty, it's empty: the envelope decides, not your emotions."
+      },
+      {
+       "q": "Why avoid taking from one envelope to fill another?",
+       "options": [
+        "To keep each need protected",
+        "Because the law forbids it",
+        "To have fewer envelopes"
+       ],
+       "bonne": 0,
+       "explication": "Each envelope protects a need: mixing them leaves one uncovered."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: end-of-month requests",
+     "texte": "At the end of the month, money requests often come when your envelopes are low. Keep a sentence ready so you can answer without guilt.",
+     "phrase": "My family budget for this month is already used. I'm noting your request and I'll get back to you when my next income comes in."
+    },
+    "dimanche": {
+     "question": "Which envelope was hardest to keep this week, and why?",
+     "aide": "Write down just one thing you will do differently next week."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: write down every small expense",
+     "texte": "This week, you write down every small expense, even 200 or 500 FCFA: fritters, phone credit, taxi, drinks. In the evening, take two minutes to complete your list. That's where the leaks hide."
+    },
+    "mercredi": {
+     "conseil": "A leak is a small expense that comes back so often you stop seeing it. Multiply its price by the number of times in the month. For example, 500 FCFA a day makes 15,000 FCFA in 30 days.",
+     "quiz": [
+      {
+       "q": "What is a small money leak?",
+       "options": [
+        "Paying the month's rent",
+        "A small repeated expense",
+        "A deposit into the Cushion"
+       ],
+       "bonne": 1,
+       "explication": "Small each time, it becomes heavy as it repeats."
+      },
+      {
+       "q": "You spend 300 FCFA on drinks every day. How much in 30 days?",
+       "options": [
+        "9,000 FCFA",
+        "3,000 FCFA",
+        "30,000 FCFA"
+       ],
+       "bonne": 0,
+       "explication": "300 times 30 gives 9,000 FCFA."
+      },
+      {
+       "q": "Why write down even very small amounts?",
+       "options": [
+        "To fill the notebook nicely",
+        "To show them to the family",
+        "Because they add up"
+       ],
+       "bonne": 2,
+       "explication": "It's often the small forgotten amounts that empty the envelope."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: small outing expenses",
+     "texte": "On weekends, small expenses follow one after another: drinks, grilled food, transport. Write them down as you go so you really see them.",
+     "phrase": "This weekend, I'm watching my spending. I'll pay my share, no more."
+    },
+    "dimanche": {
+     "question": "Which small expenses come back most often in my list this week?",
+     "aide": "Circle the 3 that come back most and write down their cost over a month."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: cut your 3 leaks",
+     "texte": "This week, for each of your 3 leaks, you choose a simple rule: reduce, replace or stop. The money you no longer spend goes into the Cushion or the Bridge to tomorrow. Write down what you set aside."
+    },
+    "mercredi": {
+     "conseil": "Cutting a leak doesn't mean giving up every pleasure. Swapping the drink you buy every day for one at the weekend is already a real cut. A gentle rule lasts longer than a harsh one.",
+     "quiz": [
+      {
+       "q": "Which rule helps most to cut a leak?",
+       "options": [
+        "A simple, precise rule",
+        "A vague promise to yourself",
+        "Stopping everything at once"
+       ],
+       "bonne": 0,
+       "explication": "A clear rule, like \"once a week\", is easier to follow."
+      },
+      {
+       "q": "You cut a leak and kept 5,000 FCFA. Where do you put it?",
+       "options": [
+        "Into a new outing",
+        "Into weekend requests",
+        "Into the Cushion or the Bridge"
+       ],
+       "bonne": 2,
+       "explication": "Money you save serves your future if it moves to another envelope right away."
+      },
+      {
+       "q": "You gave in once on a leak. What do you do?",
+       "options": [
+        "I give up the whole challenge",
+        "I go back to my rule",
+        "I blame myself"
+       ],
+       "bonne": 1,
+       "explication": "One slip doesn't erase the effort: you simply go back to the rule."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: keep your new rules",
+     "texte": "The weekend is when old habits come back. Keep your 3 rules in mind and what each one helps you keep.",
+     "phrase": "I'm changing a few habits right now. Thank you for supporting me, even if I spend less than before."
+    },
+    "dimanche": {
+     "question": "How much money did I keep by cutting my 3 leaks, and where did I put it?",
+     "aide": "Add up what each rule helped you keep and write down which envelope received it."
+    }
+   }
+  ]
+ },
+ {
+  "mois": 3,
+  "theme": "The extended family",
+  "intro": "Cousins, uncles, aunts, neighbours: the extended family often counts on you, and requests come without warning. This month, you learn to keep your Family limit and to say no with respect, without breaking the bonds.",
+  "defis": [
+   {
+    "titre": "Keep the Family envelope limit without going over",
+    "but": "Keep what you give to the extended family within the limit you set with a calm mind.",
+    "etapes": [
+     "Read your Family limit and its three parts again, and adjust it if your income has changed.",
+     "Write down each payment from the Family envelope the same day, with the amount and the person.",
+     "When the envelope is empty, put the request off until later instead of taking from another envelope."
+    ]
+   },
+   {
+    "titre": "Say no three times with your prepared sentences",
+    "but": "Use the sentences you prepared with a calm mind to turn down three requests, with respect and without long excuses.",
+    "etapes": [
+     "Choose your three sentences, rewrite them in your own words and keep them in your phone.",
+     "For each request your Family envelope can't cover, use one of your sentences.",
+     "After each no, write down who asked, the sentence you used and how you feel."
+    ]
+   }
+  ],
+  "semaines": [
+   {
+    "lundi": {
+     "titre": "This week's challenge: review your Family limit",
+     "texte": "Open your Family envelope and read the limit you set. Check that it fits your current income and that its three parts are clear. This week, write down each payment the same day, even 500 FCFA."
+    },
+    "mercredi": {
+     "conseil": "A limit is not a punishment for your family. It's the line that lets you help every month without wearing yourself out. What you decide with a calm mind protects you from decisions made in the heat of emotion.",
+     "quiz": [
+      {
+       "q": "What is the Family envelope limit for?",
+       "options": [
+        "Helping without putting home at risk",
+        "Showing the family everything you have",
+        "Never giving anything to anyone again"
+       ],
+       "bonne": 0,
+       "explication": "The limit lets you help the family while protecting the Home envelope, which comes first."
+      },
+      {
+       "q": "A request comes in and your Family envelope is empty. What do you do?",
+       "options": [
+        "I take from the Home envelope",
+        "I take a small loan to give",
+        "I note the request for later"
+       ],
+       "bonne": 2,
+       "explication": "When the envelope is empty, it's empty: you don't take from elsewhere and you don't borrow to give."
+      },
+      {
+       "q": "When should you write down a payment from the Family envelope?",
+       "options": [
+        "At the end of the month, from memory",
+        "The same day, with the amount",
+        "Only for large amounts"
+       ],
+       "bonne": 1,
+       "explication": "Writing it down the same day stops the \"a little here, a little there\" that empties the envelope without you noticing."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: small requests",
+     "texte": "On weekends, small requests multiply: phone credit, transport, a meal. Before you go out, check how much is left in your Family envelope.",
+     "phrase": "I can't this time, my family budget is already planned. I'm noting your request and I'll get back to you later."
+    },
+    "dimanche": {
+     "question": "How much left your Family envelope this week, and for whom?",
+     "aide": "Add up the payments you wrote down and compare with what is left until the end of your month."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: hold on to the end of the month",
+     "texte": "Look at what is left in your Family envelope and how many days are left in your month. If a big request comes, compare it with your grid for funerals and ceremonies before you answer. Your goal: finish the month without going over your limit."
+    },
+    "mercredi": {
+     "conseil": "Keep a small part of the Family envelope for the unexpected, like a funeral or an illness. If it isn't used, you decide at your Sunday check-in where it goes. That way, the end of the month is no longer the hardest time.",
+     "quiz": [
+      {
+       "q": "An uncle asks for a large sum for a ceremony. Your first reflex?",
+       "options": [
+        "Say yes so I don't feel ashamed",
+        "Look at the grid I made calmly",
+        "Promise everything and see later"
+       ],
+       "bonne": 1,
+       "explication": "The grid for funerals and ceremonies is decided before, not during: it tells you what you can really give."
+      },
+      {
+       "q": "You reach your Family limit sooner than planned. What do you do at the Sunday check-in?",
+       "options": [
+        "Understand why and adjust",
+        "Double the limit without thinking",
+        "Never help anyone again"
+       ],
+       "bonne": 0,
+       "explication": "The Sunday check-in is for understanding what happened and adjusting calmly, not for changing everything."
+      },
+      {
+       "q": "For a shared cost, like an aunt's health care, what is the best way?",
+       "options": [
+        "Carry it all without a word",
+        "Put it down without telling anyone",
+        "Share it with the family"
+       ],
+       "bonne": 2,
+       "explication": "What is shared gets shared: with amounts and dates in writing, everyone knows what they do."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: ceremonies",
+     "texte": "A ceremony or an end-of-mourning ceremony may fall this weekend. Before you go, decide the amount you will give, based on your grid, and take only that sum with you.",
+     "phrase": "I'm contributing what I had planned. Let's see who else can add to it."
+    },
+    "dimanche": {
+     "question": "Did you keep your Family limit this month?",
+     "aide": "If yes, write down what helped you; if not, write down when you went over and why."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: prepare your three sentences",
+     "texte": "Read your prepared sentences again and keep the three that sound most like you. Write them in your phone and say them out loud once. This week, use one as soon as a request goes beyond your Family envelope."
+    },
+    "mercredi": {
+     "conseil": "A good no has three parts: acknowledge the person, say clearly what you can't do, offer what you can do. No need for long excuses. One short, calm sentence is enough.",
+     "quiz": [
+      {
+       "q": "Why prepare your sentences with a calm mind?",
+       "options": [
+        "To look strict with family",
+        "To never spend a single time",
+        "To avoid deciding under emotion"
+       ],
+       "bonne": 2,
+       "explication": "A sentence ready in advance keeps you from giving in under the pressure of the moment."
+      },
+      {
+       "q": "A cousin insists after your no. You say:",
+       "options": [
+        "\"Fine, okay, I'll find the money\"",
+        "\"I understand, my answer stays the same\"",
+        "You hang up without a single word"
+       ],
+       "bonne": 1,
+       "explication": "You turn down the request, not the person: calm, clear and without cutting the bond."
+      },
+      {
+       "q": "What can you offer when you turn down a sum?",
+       "options": [
+        "What I can really do",
+        "A loan I can't afford to lose",
+        "A promise for later"
+       ],
+       "bonne": 0,
+       "explication": "Offering what you can really do shows you are still there for the person, within your limits."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: requests face to face",
+     "texte": "In front of others, it's harder to say no. Keep your sentence in mind before you go to a party or a family visit.",
+     "phrase": "I can't give you all of it, but I can contribute a little. Let's see together what is possible."
+    },
+    "dimanche": {
+     "question": "How many times did you say no with one of your sentences this week?",
+     "aide": "Write down each no, the sentence you used and how you felt, even if it was hard."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: reach three no's",
+     "texte": "Count the no's you have already said and aim to reach three before the end of your month. After each no, write down the person's reaction and your own. If a sentence doesn't go down well, rewrite it in your own words."
+    },
+    "mercredi": {
+     "conseil": "Turning down the request is not turning down the person. You can keep the bond with a call, a visit or some advice. Respect in the way you say it matters as much as the answer.",
+     "quiz": [
+      {
+       "q": "After your no, someone says you've changed. The right reaction?",
+       "options": [
+        "Stay calm and keep my answer",
+        "Give in to make peace right away",
+        "Answer with a stronger reproach"
+       ],
+       "bonne": 0,
+       "explication": "Staying calm and firm protects your answer without damaging the relationship."
+      },
+      {
+       "q": "One of your sentences goes down badly every time. What do you do?",
+       "options": [
+        "Drop it and say yes to everything",
+        "Shout it louder next time",
+        "Rewrite it in my own words"
+       ],
+       "bonne": 2,
+       "explication": "A sentence that sounds like you rings truer and goes down better."
+      },
+      {
+       "q": "What does a well-made no give you?",
+       "options": [
+        "Shame in front of the whole family",
+        "The strength to help over time",
+        "More money at the end of the month"
+       ],
+       "bonne": 1,
+       "explication": "Saying no to a request is often saying yes to your ability to help for a long time."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: guilt",
+     "texte": "After a no, guilt may come back over the weekend. Read your notes again: your no protects your home and your ability to help later.",
+     "phrase": "I understand my answer disappoints you. It stays the same, and it changes nothing about how much I care for you."
+    },
+    "dimanche": {
+     "question": "Did you say your three no's with respect this month?",
+     "aide": "Read your notes again: which sentence worked best, and which one do you want to change?"
+    }
+   }
+  ]
+ },
+ {
+  "mois": 4,
+  "theme": "Debts",
+  "intro": "Debts often weigh on you in silence: a loan from a relative, a salary advance, a Mobile Money loan, a late tontine contribution. This month, you put them all in writing and choose which one to start with, without taking any new loan.",
+  "defis": [
+   {
+    "titre": "List all your debts",
+    "but": "See in one place everything you owe, to whom and how much.",
+    "etapes": [
+     "Write each debt on its own line: to whom, how much, since when.",
+     "For each one, add what you repay per month and the promised date, if there is one.",
+     "Add up the total, without judging yourself: it's your starting point."
+    ]
+   },
+   {
+    "titre": "Choose the first debt to repay and set an amount per month",
+    "but": "Start with just one debt, with a monthly amount that fits your income without emptying Home or the Cushion.",
+    "etapes": [
+     "Choose just one debt: the one that weighs on you most or that is hurting a relationship.",
+     "Set an amount per month you can keep up, even a small one, for example 5,000 FCFA.",
+     "Go and see the person or the organisation and offer this repayment plan with respect, then write down the agreement."
+    ]
+   }
+  ],
+  "semaines": [
+   {
+    "lundi": {
+     "titre": "This week's challenge: write down all your debts",
+     "texte": "Take your notebook or your phone and write down each debt, even a small one: a relative, a shop, a Mobile Money loan, a salary advance. For each one, write to whom, how much and since when. Nothing should stay only in your head."
+    },
+    "mercredi": {
+     "conseil": "As long as a debt stays in your head, it feels heavier or gets forgotten. Written down, it becomes a number you can organise. A 2,000 FCFA debt at the shop counts too.",
+     "quiz": [
+      {
+       "q": "Which debts should go on your list?",
+       "options": [
+        "Only the biggest ones",
+        "All of them, even small ones",
+        "Only work-related ones"
+       ],
+       "bonne": 1,
+       "explication": "Small debts add up fast: they all belong on the list."
+      },
+      {
+       "q": "For each debt, what do you write down first?",
+       "options": [
+        "The person's name and nothing else",
+        "An excuse for being late",
+        "To whom, how much, since when"
+       ],
+       "bonne": 2,
+       "explication": "These three facts are enough to start organising the repayment."
+      },
+      {
+       "q": "You find a high total. The right attitude?",
+       "options": [
+        "Look at the number without judging myself",
+        "Hide the list and forget everything",
+        "Take a loan to settle it all"
+       ],
+       "bonne": 0,
+       "explication": "The total is a starting point. A new loan to repay often adds one more debt."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: small credit",
+     "texte": "On weekends, it's easy to buy on credit at the shop or ask for a small advance. This week, try not to add a new line to your list.",
+     "phrase": "Thank you, but I'd rather not buy on credit this time. I'll come back when I have the money."
+    },
+    "dimanche": {
+     "question": "Is your list of debts complete?",
+     "aide": "Think back over the last six months: shop, family, friends, work, Mobile Money, tontine."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: complete and total your list",
+     "texte": "Go back to your list and add, for each debt, what you already repay per month and the promised date, if there is one. Then add up the total of everything you owe. Keep this number close to your envelopes."
+    },
+    "mercredi": {
+     "conseil": "A debt to a relative is still a debt, even if the person doesn't ask for it. Writing it down respects the person and the relationship. You will also know better what to say when you see each other.",
+     "quiz": [
+      {
+       "q": "A relative lent you money without setting a date. What do you do?",
+       "options": [
+        "I forget it since they say nothing",
+        "I erase it from my list",
+        "I keep it on my list"
+       ],
+       "bonne": 2,
+       "explication": "Even without a date, this debt exists: keeping it in writing protects the relationship."
+      },
+      {
+       "q": "Why add up the total of your debts?",
+       "options": [
+        "To see where I really stand",
+        "To feel guilty every day",
+        "To show it to the whole family"
+       ],
+       "bonne": 0,
+       "explication": "The total gives you a clear view, and a clear view helps you decide calmly."
+      },
+      {
+       "q": "Someone offers you a new loan to repay your debts. Good idea?",
+       "options": [
+        "Yes, it settles everything at once",
+        "No, it often adds a debt",
+        "Yes, if it's a nice round amount"
+       ],
+       "bonne": 1,
+       "explication": "Borrowing to repay only changes who you owe, often while paying more."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: promises",
+     "texte": "When you meet someone you owe money to, it's tempting to promise an impossible date. This weekend, promise nothing your list doesn't let you keep.",
+     "phrase": "I haven't forgotten what I owe you. I'm preparing a plan and I'll come back to you with a clear proposal."
+    },
+    "dimanche": {
+     "question": "What is the total of your debts today?",
+     "aide": "Add up all the lines, then write the number next to your envelopes, without judging yourself."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: choose your first debt",
+     "texte": "Read your list again and choose just one debt to start with: the one that weighs on you most or that is hurting a relationship. Then set an amount per month that fits your income without emptying the Home envelope. A small amount you keep up is better than a big amount you only promise."
+    },
+    "mercredi": {
+     "conseil": "Never take a new loan to repay a debt: you only change who you owe. Also keep making a small deposit into your cushion. Without it, the first surprise sends you back to borrowing.",
+     "quiz": [
+      {
+       "q": "How do you choose your first debt?",
+       "options": [
+        "The one that weighs on me most",
+        "The one owed to the kindest neighbour",
+        "A random one from the list"
+       ],
+       "bonne": 0,
+       "explication": "Starting with the debt that feels heaviest to you brings relief quickly."
+      },
+      {
+       "q": "What monthly amount should you set?",
+       "options": [
+        "My whole salary at once",
+        "An amount I can keep up",
+        "Nothing until I have it all"
+       ],
+       "bonne": 1,
+       "explication": "A realistic amount, kept up every month, moves you forward without putting home at risk."
+      },
+      {
+       "q": "While repaying, what do you do with the Cushion?",
+       "options": [
+        "Empty it to go faster",
+        "Forget it until the end",
+        "Keep a small deposit going"
+       ],
+       "bonne": 2,
+       "explication": "Without a cushion, the first surprise pushes you to borrow again."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: leisure spending",
+     "texte": "A weekend outing or purchase can eat up the amount planned for your debt. Set this amount aside as soon as your income arrives, like a separate envelope.",
+     "phrase": "I'm not going out this weekend, I have a commitment to keep. Let's meet another time."
+    },
+    "dimanche": {
+     "question": "Which debt did you choose, and what amount per month?",
+     "aide": "Write down the debt, the amount and the point in your month when you set it aside."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: offer your repayment plan",
+     "texte": "Go and see the person or the organisation you owe, or call, and offer your amount per month with a date. Speak calmly, acknowledge the debt and say what you can really do. Write down the agreement, even in a simple message."
+    },
+    "mercredi": {
+     "conseil": "Negotiating is not running away from the debt. It shows you take it seriously. A written agreement, with an amount and a date, protects both sides.",
+     "quiz": [
+      {
+       "q": "How do you start the talk with the person you owe?",
+       "options": [
+        "By avoiding the subject as long as possible",
+        "By acknowledging the debt calmly",
+        "By promising everything for this week"
+       ],
+       "bonne": 1,
+       "explication": "Acknowledging the debt calmly helps the person trust you enough to hear your proposal."
+      },
+      {
+       "q": "The person refuses your amount. What do you do?",
+       "options": [
+        "Listen and offer another realistic plan",
+        "Promise an amount I can't keep up",
+        "Take a loan to pay them all at once"
+       ],
+       "bonne": 0,
+       "explication": "You look for an agreement you can keep together, with no impossible promise and no new loan."
+      },
+      {
+       "q": "Why write down the agreement?",
+       "options": [
+        "To change it later without saying anything",
+        "To forget it once it's signed",
+        "So everyone knows what and when"
+       ],
+       "bonne": 2,
+       "explication": "A written agreement avoids misunderstandings: everyone knows the amount and the date."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: new loan requests",
+     "texte": "While you are repaying, someone may in turn ask you for a loan. Remember: never lend money you need.",
+     "phrase": "Right now, I'm repaying my own debts and I can't lend. If I can give a little later, I'll tell you."
+    },
+    "dimanche": {
+     "question": "Did you offer your repayment plan, and what did the person say?",
+     "aide": "Write down the agreement or the answer, then the date of the first payment in your tracking."
+    }
+   }
+  ]
+ },
+ {
+  "mois": 5,
+  "theme": "Parents",
+  "intro": "Parents' needs come back every month and often fall on just one person among the siblings. This month, you organise the sharing with your brothers and sisters, then you build a small fund for their health costs.",
+  "defis": [
+   {
+    "titre": "Organise how the siblings share the parents' costs",
+    "but": "Move from a load carried by one person to a written plan, with amounts and dates.",
+    "etapes": [
+     "Make a list, with amounts, of what the parents cost each month.",
+     "Bring the siblings together and decide in writing who pays what, how much and on what date.",
+     "Check in after one month and adjust without blame."
+    ]
+   },
+   {
+    "titre": "Build a health fund for the parents",
+    "but": "Have a small amount set aside for the parents' health costs, with clear rules on how it is used.",
+    "etapes": [
+     "Choose where to keep the fund, separate from your other envelopes.",
+     "Agree with the siblings on a small amount to pay in each month.",
+     "Write down together what the fund is for, who can release it and how everyone is told."
+    ]
+   }
+  ],
+  "semaines": [
+   {
+    "lundi": {
+     "titre": "This week's challenge: put numbers on the parents' costs",
+     "texte": "This week, write down everything your parents cost in a month: food, bills, transport, health, visits. Next to each line, write who pays it today. This table will be the basis for the talk with your siblings."
+    },
+    "mercredi": {
+     "conseil": "Write down real amounts, even rough ones, rather than impressions. A number on the table avoids the \"I'm always the one who pays\". The talk becomes planning, not blame.",
+     "quiz": [
+      {
+       "q": "Why put numbers on the parents' costs before talking to the siblings?",
+       "options": [
+        "To show that you give more than the others",
+        "So the talk starts from shared facts",
+        "To ask the parents to spend less"
+       ],
+       "bonne": 1,
+       "explication": "With numbers, siblings organise themselves instead of judging each other."
+      },
+      {
+       "q": "A small expense for the parents comes back every month. How do you write it down?",
+       "options": [
+        "With its usual amount per month",
+        "Only when it becomes very high",
+        "Not at all, it's too small"
+       ],
+       "bonne": 0,
+       "explication": "Small regular expenses often weigh more than big rare ones."
+      },
+      {
+       "q": "Who should see the table of the parents' costs?",
+       "options": [
+        "Only you, to avoid any family argument",
+        "The neighbours, to get their opinion",
+        "The brothers and sisters who will share"
+       ],
+       "bonne": 2,
+       "explication": "Sharing is prepared with the people who will share."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: requests made in the parents' name",
+     "texte": "This weekend, someone may ask you for money \"for Dad\" or \"for Mum\". Before you pay, check whether this need is already in your table, and add it if it isn't.",
+     "phrase": "I want the parents to have everything they need, so I'm noting this need and we'll add it to what the siblings share."
+    },
+    "dimanche": {
+     "question": "How much do your parents cost per month, and what part do you carry today?",
+     "aide": "Add up the lines in your table, then circle the ones you pay with no help."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: the siblings' meeting about the parents",
+     "texte": "This week, suggest a time to your siblings, on a WhatsApp call or in person, with your table of costs. During the meeting, write down who pays what, how much and on what date. Then send the written summary to the group."
+    },
+    "mercredi": {
+     "conseil": "Each person contributes according to their means: a fixed amount, a specific expense, or time for visits and errands. Help with time counts too, as long as it's written down. Also set the date of the next check-in.",
+     "quiz": [
+      {
+       "q": "Which siblings' decision is most likely to be kept?",
+       "options": [
+        "\"Everyone sends 10,000 FCFA on a set date\"",
+        "\"Everyone needs to make an effort\"",
+        "\"We'll see depending on what's needed\""
+       ],
+       "bonne": 0,
+       "explication": "Sharing works when it's written down, with amounts and dates."
+      },
+      {
+       "q": "A brother or sister has no money right now. What can you offer them?",
+       "options": [
+        "Leave them out of the siblings' decisions",
+        "Quietly pay their share for them every month",
+        "Help with time: visits or errands"
+       ],
+       "bonne": 2,
+       "explication": "Each person helps according to their means, and time given counts too."
+      },
+      {
+       "q": "After the meeting, what do you do with the decisions?",
+       "options": [
+        "You keep them in your head",
+        "You write them in the group",
+        "You tell only the parents"
+       ],
+       "bonne": 1,
+       "explication": "A written decision can be checked; a spoken one gets forgotten."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: falling back into old habits",
+     "texte": "After the meeting, it's very tempting to pay for everything yourself at the first need. If an expense is planned in the sharing, let the person in charge pay it.",
+     "phrase": "We decided together that you take this expense, so I'll let you pay it and I'll take care of my share."
+    },
+    "dimanche": {
+     "question": "What did the siblings decide, and is the date of the next check-in set?",
+     "aide": "Read the written summary again and check that each line has a name, an amount and a date."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: open the parents' health fund",
+     "texte": "This week, choose where to keep the health fund: a separate Mobile Money account, an envelope or a tontine. It doesn't mix with your cushion or with the home money. Make a first deposit, even a small one, for example 2,000 FCFA."
+    },
+    "mercredi": {
+     "conseil": "This fund pays the parents' health costs when they come, without running around to find money. It doesn't replace a health worker's advice: it just keeps you from deciding in a panic. Regularity matters more than the amount.",
+     "quiz": [
+      {
+       "q": "Why keep the health fund separate?",
+       "options": [
+        "So you can spend it more easily",
+        "To hide it from the other siblings",
+        "To know what is available"
+       ],
+       "bonne": 2,
+       "explication": "Separate money can be seen and counted; mixed in, it disappears into daily spending."
+      },
+      {
+       "q": "Which envelope does your share for the health fund come from?",
+       "options": [
+        "The Home envelope",
+        "The Family envelope",
+        "Your safety Cushion"
+       ],
+       "bonne": 1,
+       "explication": "The parents' costs belong to the Family envelope, with its limit; the Cushion protects your home."
+      },
+      {
+       "q": "Which first deposit is the right one?",
+       "options": [
+        "A small amount you can keep up",
+        "A big amount at once, then nothing",
+        "Nothing until your salary goes up"
+       ],
+       "bonne": 0,
+       "explication": "Regularity builds the fund, not one big single gesture."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: the fund is not an open cash box",
+     "texte": "This weekend, someone may ask you to use the fund for something else: a party, a trip, a quick favour. Remember it has only one use, the parents' health.",
+     "phrase": "This money is set aside for the parents' health, I don't touch it for anything else, but we can look for another solution together."
+    },
+    "dimanche": {
+     "question": "Where is the health fund, and how much did you put in this week?",
+     "aide": "Write down the amount deposited and where it is kept, so you can find it without searching."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: write the health fund rules",
+     "texte": "This week, suggest that each sibling pays a small amount into the fund every month. Write three rules together: what it is for, who can release it, and how everyone is told when it is used."
+    },
+    "mercredi": {
+     "conseil": "Choose one person to keep the fund and another who can check the balance. Keep the receipts for each expense and share them in the group. Trust holds better when everything is visible.",
+     "quiz": [
+      {
+       "q": "A parent has a health expense. Who decides to use the fund?",
+       "options": [
+        "Whoever calls first, without telling anyone",
+        "The person chosen under your rules",
+        "Nobody, we wait for the next meeting"
+       ],
+       "bonne": 1,
+       "explication": "Rules written in advance avoid deciding in a rush and in a quarrel."
+      },
+      {
+       "q": "After an expense paid from the fund, what do you do?",
+       "options": [
+        "You only tell your parents",
+        "You put the money back without a word",
+        "You show the receipt to the siblings"
+       ],
+       "bonne": 2,
+       "explication": "A visible expense keeps everyone's trust."
+      },
+      {
+       "q": "Are the health fund and the Cushion the same thing?",
+       "options": [
+        "No, the Cushion protects your home",
+        "Yes, you can mix everything",
+        "Yes, but only when needed"
+       ],
+       "bonne": 0,
+       "explication": "The Cushion protects your home; the health fund is for the parents and is shared with the siblings."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: the emergency that makes you forget everything",
+     "texte": "If a health expense comes up this weekend, follow the written rules before taking out your own money. Let the siblings know in the group, even with a short message.",
+     "phrase": "I'm using the fund the way we decided, and I'm sending the receipt to the group so everyone knows."
+    },
+    "dimanche": {
+     "question": "Are the health fund rules written down and known to all the siblings?",
+     "aide": "Check that everyone has received the three rules and knows how much to pay in each month."
+    }
+   }
+  ]
+ },
+ {
+  "mois": 6,
+  "theme": "Ceremonies",
+  "intro": "Funerals, weddings, bride prices and end-of-mourning ceremonies often come without warning and quickly empty the Family envelope. This month, you review your grid with a calm mind, then you prepare in advance for the ceremonies you already know about.",
+  "defis": [
+   {
+    "titre": "Review your grid for funerals and ceremonies",
+    "but": "Update, with a calm mind, your usual amount and your absolute maximum for each type of ceremony.",
+    "etapes": [
+     "Look at what you really gave for ceremonies over the last few months.",
+     "Adjust your usual amount and your absolute maximum for each line of your grid.",
+     "Prepare your sentences to announce what you give, without long explanations."
+    ]
+   },
+   {
+    "titre": "Plan for the year's weddings and bride prices",
+    "but": "List the weddings and bride prices announced for the next twelve months and set a little aside each month.",
+    "etapes": [
+     "List the weddings and bride prices already announced or likely.",
+     "Set your contribution for each one based on your grid.",
+     "Split the total into small amounts to set aside each month."
+    ]
+   }
+  ],
+  "semaines": [
+   {
+    "lundi": {
+     "titre": "This week's challenge: look back at what you gave",
+     "texte": "This week, find in your notes or your Mobile Money messages what you gave for funerals and ceremonies over the last few months. Compare with your grid: did you keep to your amounts or go over them? Write down the gaps without judging yourself."
+    },
+    "mercredi": {
+     "conseil": "A grid is reviewed with a calm mind, never on the day of a ceremony. If you often went over your maximum, maybe the grid was too low, or the pressure too strong. Both can be fixed.",
+     "quiz": [
+      {
+       "q": "When is the right time to review your grid?",
+       "options": [
+        "On the day, in front of the whole family",
+        "When the grieving family calls",
+        "Calmly, at the Sunday check-in"
+       ],
+       "bonne": 2,
+       "explication": "Decide before, not during: in front of the gathered family, emotion decides for you."
+      },
+      {
+       "q": "You went over your maximum three times. What do you do?",
+       "options": [
+        "You look for why and adjust the grid",
+        "You drop the grid, it's no use anymore",
+        "You borrow to keep to your amounts"
+       ],
+       "bonne": 0,
+       "explication": "A grid you went over can be fixed; it stays your guide for next time."
+      },
+      {
+       "q": "A ceremony grid is:",
+       "options": [
+        "A list of people to stop helping",
+        "A usual amount and a maximum",
+        "A promise to give at every ceremony"
+       ],
+       "bonne": 1,
+       "explication": "For each type of ceremony, you set your usual amount and your absolute maximum."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: the unexpected ceremony",
+     "texte": "A funeral or a celebration may fall this weekend. Before you leave, check your grid and get the planned money ready, no more.",
+     "phrase": "I'm with you with all my heart, and here is my contribution: it's what I can give today."
+    },
+    "dimanche": {
+     "question": "At the last ceremonies, did you keep to your grid, and if not, why?",
+     "aide": "For each ceremony, write down the planned amount, the amount given and what made you change."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: update your grid",
+     "texte": "This week, go over each line of your grid: funeral of a close relative, of the extended family, of a colleague or a friend, wedding, end-of-mourning ceremony. Set your usual amount and your absolute maximum again, staying within the Family envelope limit."
+    },
+    "mercredi": {
+     "conseil": "Your grid can also include help in kind or in time: cooking, driving, hosting. It's not giving less, it's giving differently. Write these options next to the amounts.",
+     "quiz": [
+      {
+       "q": "Your grid must fit within which limit?",
+       "options": [
+        "What the other guests give that day",
+        "The Family envelope limit",
+        "The Cushion money if needed"
+       ],
+       "bonne": 1,
+       "explication": "Ceremonies are paid from the Family envelope, and when it's empty, it's empty."
+      },
+      {
+       "q": "You can't give money for a funeral. What can you offer?",
+       "options": [
+        "Nothing, you simply avoid going",
+        "A quick loan to do like the others",
+        "Your help with cooking or hosting"
+       ],
+       "bonne": 2,
+       "explication": "Your presence and your help count, and you never borrow to give."
+      },
+      {
+       "q": "Where do you keep your updated grid?",
+       "options": [
+        "Where you see it often",
+        "In your head, never written down",
+        "With a friend who keeps it for you"
+       ],
+       "bonne": 0,
+       "explication": "A written, visible grid helps you decide quickly, without getting carried away."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: group pressure",
+     "texte": "During a ceremony, people sometimes announce everyone's amounts out loud. Decide what you give before you leave, and stick to your grid even if others give more.",
+     "phrase": "Everyone gives according to their means, here is my share, and I'm available to help on the spot."
+    },
+    "dimanche": {
+     "question": "Is your new grid written down, with a usual amount and a maximum for each line?",
+     "aide": "Check that the possible total stays within your Family envelope limit."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: the list of weddings and bride prices",
+     "texte": "This week, list the weddings and bride prices already announced or very likely in the next twelve months: close family, extended family, friends. For each one, write down your link to the person and the planned date if you know it."
+    },
+    "mercredi": {
+     "conseil": "A bride price or a wedding is often announced long in advance. That time is your chance: a big amount paid at once becomes small amounts set aside each month. Ask for the dates as soon as people talk about it.",
+     "quiz": [
+      {
+       "q": "Why list weddings and bride prices in advance?",
+       "options": [
+        "To spread the effort over several months",
+        "To know who to say no to without thinking",
+        "To compare what each cousin gives"
+       ],
+       "bonne": 0,
+       "explication": "What is planned gets prepared in small amounts; what comes all at once gets paid in a panic."
+      },
+      {
+       "q": "A ceremony is announced, but with no date. What do you do?",
+       "options": [
+        "You wait for someone to call you",
+        "You ignore it until the last day",
+        "You note it and ask for the date"
+       ],
+       "bonne": 2,
+       "explication": "A date known early gives you time to set money aside."
+      },
+      {
+       "q": "In your list, what do you write down for each ceremony?",
+       "options": [
+        "The outfit you will wear that day",
+        "Your link and your planned share",
+        "The caterer's name and the venue"
+       ],
+       "bonne": 1,
+       "explication": "Your link to the person helps you place the ceremony in your grid."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: family announcements",
+     "texte": "At family gatherings, people often talk about the next weddings and bride prices. Listen, write down what you learn, but don't promise any amount on the spot.",
+     "phrase": "Congratulations, that's wonderful news; I'll see what I can plan and come back to you with my share."
+    },
+    "dimanche": {
+     "question": "How many weddings and bride prices have you written down for the next twelve months?",
+     "aide": "Count the lines in your list and circle the ones that already have a date."
+    }
+   },
+   {
+    "lundi": {
+     "titre": "This week's challenge: the small amount each month",
+     "texte": "This week, set your contribution for each ceremony on your list, based on your grid. Add it all up, then split it into small amounts to set aside each month in the Family envelope. For example, 60,000 FCFA over 12 months is 5,000 FCFA a month."
+    },
+    "mercredi": {
+     "conseil": "If the total goes over your Family limit, don't take the difference from Home. Choose instead: contribute less, help in another way, or make a joint contribution with your siblings. A ceremony in the close family can be prepared together.",
+     "quiz": [
+      {
+       "q": "You plan 60,000 FCFA for ceremonies over 12 months. How much do you set aside each month?",
+       "options": [
+        "6,000 FCFA",
+        "5,000 FCFA",
+        "12,000 FCFA"
+       ],
+       "bonne": 1,
+       "explication": "60,000 divided by 12 gives 5,000 FCFA a month, in this example."
+      },
+      {
+       "q": "The total for ceremonies goes over your Family limit. The best answer?",
+       "options": [
+        "Adjust your share or help differently",
+        "Take the difference from Home",
+        "Take a loan to cover everything"
+       ],
+       "bonne": 0,
+       "explication": "Home stays the priority, and you never borrow to give."
+      },
+      {
+       "q": "Where do you keep the money set aside for ceremonies?",
+       "options": [
+        "In your safety Cushion",
+        "With the home money",
+        "In the Family envelope"
+       ],
+       "bonne": 2,
+       "explication": "Ceremonies belong to the Family envelope; the Cushion stays for surprises at home."
+      }
+     ]
+    },
+    "vendredi": {
+     "titre": "Weekend alert: the last-minute contribution",
+     "texte": "This weekend, someone may ask you to contribute right away to a wedding or a bride price. If the ceremony is on your list, give what is planned; if not, take the time to place it in your grid.",
+     "phrase": "I'm contributing as I planned, and I can't go beyond this amount."
+    },
+    "dimanche": {
+     "question": "How much do you set aside each month for the planned ceremonies, and where?",
+     "aide": "Write down the monthly amount and check that it fits within your Family envelope limit."
+    }
+   }
+  ]
+ }
+]
