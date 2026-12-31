@@ -391,6 +391,9 @@ Object.assign(TR.ar=TR.ar||{},{"Préparé pour": "أُعدّت لـ", "Lecture d
 Object.assign(TR.en=TR.en||{},{"Poste": "Item", "Écart": "Gap"});
 Object.assign(TR.es=TR.es||{},{"Poste": "Concepto", "Écart": "Diferencia"});
 Object.assign(TR.ar=TR.ar||{},{"Poste": "البند", "Écart": "الفرق"});
+Object.assign(TR.en=TR.en||{},{"Nombre de mois": "Number of months", "mois": "months", "par mois": "per month", "Tu choisis la durée, le montant se calcule tout seul. Le Groupe Intelligence Plus confirme avec toi avant tout paiement.": "You choose the length and the amount is calculated for you. Groupe Intelligence Plus confirms with you before any payment.", "Pour un projet d'envergure, le cabinet Groupe Intelligence Plus étudie ton projet avec toi et te remet un devis.": "For a larger project, Groupe Intelligence Plus studies it with you and gives you a quote.", "Tu veux être accompagné pour de vrai ? Écris-nous ta demande. Choisis ta formule et ta durée : le Groupe Intelligence Plus étudie ta demande et te recontacte avant tout paiement.": "Want real support? Send us your request. Choose your formula and length: Groupe Intelligence Plus studies your request and contacts you before any payment."});
+Object.assign(TR.es=TR.es||{},{"Nombre de mois": "Número de meses", "mois": "meses", "par mois": "al mes", "Tu choisis la durée, le montant se calcule tout seul. Le Groupe Intelligence Plus confirme avec toi avant tout paiement.": "Eliges la duración y el importe se calcula solo. Groupe Intelligence Plus lo confirma contigo antes de cualquier pago.", "Pour un projet d'envergure, le cabinet Groupe Intelligence Plus étudie ton projet avec toi et te remet un devis.": "Para un proyecto grande, Groupe Intelligence Plus lo estudia contigo y te da un presupuesto.", "Tu veux être accompagné pour de vrai ? Écris-nous ta demande. Choisis ta formule et ta durée : le Groupe Intelligence Plus étudie ta demande et te recontacte avant tout paiement.": "¿Quieres un acompañamiento de verdad? Escríbenos. Elige tu fórmula y la duración: Groupe Intelligence Plus estudia tu solicitud y te contacta antes de cualquier pago."});
+Object.assign(TR.ar=TR.ar||{},{"Nombre de mois": "عدد الأشهر", "mois": "أشهر", "par mois": "شهرياً", "Tu choisis la durée, le montant se calcule tout seul. Le Groupe Intelligence Plus confirme avec toi avant tout paiement.": "تختار المدة ويُحسب المبلغ تلقائياً. يؤكد معك Groupe Intelligence Plus قبل أي دفع.", "Pour un projet d'envergure, le cabinet Groupe Intelligence Plus étudie ton projet avec toi et te remet un devis.": "للمشروع الكبير، يدرس Groupe Intelligence Plus مشروعك معك ويقدّم لك عرض سعر.", "Tu veux être accompagné pour de vrai ? Écris-nous ta demande. Choisis ta formule et ta durée : le Groupe Intelligence Plus étudie ta demande et te recontacte avant tout paiement.": "تريد مرافقة حقيقية؟ اكتب لنا طلبك. اختر الصيغة والمدة: يدرس Groupe Intelligence Plus طلبك ويتواصل معك قبل أي دفع."});
 const L=s=>(LANG&&LANG!=='fr'&&TR[LANG]&&TR[LANG][s]!=null)?TR[LANG][s]:s;
 function choisirLangue(l){try{localStorage.setItem('pont_langue',l)}catch(e){}location.reload()}
 function ecranLangue(){
@@ -817,12 +820,14 @@ async function vueRevenu(){
 }
 
 /* ---------- Bâtisseur Premium : demande d'accompagnement (Groupe Intelligence Plus) ---------- */
-let PREM={formule:'analyse',message:'',contact:'',plan:'',envoye:false,erreur:'',enCours:false};
+const PRIX_P={analyse:10000,suivi:10000};let PREM={formule:'analyse',mois:3,message:'',contact:'',plan:'',envoye:false,erreur:'',enCours:false};
 function premiumHTML(){
   if(PREM.envoye)return '<div class="carte"><h2 style="margin:0 0 6px">'+L('Demande envoyée')+'</h2><p style="margin:0">'+L('Merci ! L\'équipe du Groupe Intelligence Plus étudie ta demande et te recontacte pour te proposer une formule et un prix.')+'</p></div>';
   const F=[['analyse',L('Analyse approfondie'),L('Une étude plus poussée de ton idée, avec des données recherchées sur ton secteur et ton pays.')],['suivi',L('Suivi personnalisé'),L('Un accompagnement régulier pour lancer ton activité, avec des points d\'étape et des ajustements de ton plan.')],['cabinet',L('Projet d\'envergure'),L('Pour un projet plus important : étude de marché et enquêtes de terrain menées par le cabinet Groupe Intelligence Plus.')]];
-  let h='<div class="carte" id="premium"><h2 style="margin:0 0 6px">'+L('Aller plus loin avec Bâtisseur Premium')+'</h2><p style="margin:0 0 10px">'+L('Tu veux être accompagné pour de vrai ? Écris-nous ta demande. Le Groupe Intelligence Plus l\'étudie et te propose une formule adaptée, avec son prix, avant tout engagement.')+'</p>';
+  let h='<div class="carte" id="premium"><h2 style="margin:0 0 6px">'+L('Aller plus loin avec Bâtisseur Premium')+'</h2><p style="margin:0 0 10px">'+L('Tu veux être accompagné pour de vrai ? Écris-nous ta demande. Choisis ta formule et ta durée : le Groupe Intelligence Plus étudie ta demande et te recontacte avant tout paiement.')+'</p>';
   h+=F.map(f=>'<label class="etape"><input type="radio" name="pform" data-pform="'+f[0]+'"'+(PREM.formule===f[0]?' checked':'')+'><span>'+f[1]+' : '+f[2]+'</span></label>').join('');
+  if(PRIX_P[PREM.formule]){const px=PRIX_P[PREM.formule];h+='<label for="pmois">'+L('Nombre de mois')+'</label><select id="pmois" data-pch="mois">'+Array.from({length:36},(_,i)=>'<option value="'+(i+1)+'"'+(+PREM.mois===i+1?' selected':'')+'>'+(i+1)+' '+L('mois')+'</option>').join('')+'</select><p class="total" style="margin:8px 0 0"><span>'+nb(px)+' FCFA '+L('par mois')+'</span><b id="ptotal">'+nb(px*(+PREM.mois||1))+' FCFA</b></p><p class="aide" style="margin:4px 0 0">'+L('Tu choisis la durée, le montant se calcule tout seul. Le Groupe Intelligence Plus confirme avec toi avant tout paiement.')+'</p>'}
+  else h+='<p class="aide" style="margin:8px 0 0">'+L('Pour un projet d\'envergure, le cabinet Groupe Intelligence Plus étudie ton projet avec toi et te remet un devis.')+'</p>';
   if(REV.plans.length)h+='<label for="pplan">'+L('Le plan concerné (facultatif)')+'</label><select id="pplan" data-pch="plan"><option value="">'+L('Aucun')+'</option>'+REV.plans.map(x=>'<option value="'+esc(x.id)+'"'+(PREM.plan===x.id?' selected':'')+'>'+esc((x.plan||{}).titre||L('Mon plan'))+'</option>').join('')+'</select>';
   h+='<label for="pmsg">'+L('Ton projet et ce que tu attends de nous')+'</label><textarea id="pmsg" data-pch="message" rows="5">'+esc(PREM.message)+'</textarea>';
   h+='<label for="pcon">'+L('Ton numéro WhatsApp pour te répondre')+'</label><input id="pcon" data-pch="contact" inputmode="tel" placeholder="+242 06 123 45 67" value="'+esc(PREM.contact)+'">';
@@ -833,13 +838,13 @@ function premiumHTML(){
 async function envoyerPremium(){
   if(String(PREM.message).trim().length<10){PREM.erreur=L('Décris ton projet en quelques phrases.');vueRevenu();return}
   PREM.enCours=true;PREM.erreur='';vueRevenu();
-  try{await api('pont_premium_demande',{p_jeton:jeton,p_formule:PREM.formule,p_message:PREM.message,p_contact:PREM.contact,p_plan:PREM.plan||null});PREM.envoye=true;toast(L('Demande envoyée'))}
+  try{await api('pont_premium_demande',{p_jeton:jeton,p_formule:PREM.formule,p_message:PREM.message,p_contact:PREM.contact,p_plan:PREM.plan||null,p_mois:PRIX_P[PREM.formule]?(+PREM.mois||1):null});PREM.envoye=true;toast(L('Demande envoyée'))}
   catch(x){PREM.erreur=x.message==='Failed to fetch'?L('Hors connexion : reconnecte-toi à Internet puis réessaie.'):x.message}
   PREM.enCours=false;if(vueOutil==='revenuVue'){vueRevenu();const p=$('premium');if(p)p.scrollIntoView()}
 }
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.id==='bPremium')envoyerPremium()});
-document.addEventListener('change',e=>{const el=e.target;if(el.dataset&&el.dataset.pform)PREM.formule=el.dataset.pform;if(el.dataset&&el.dataset.pch==='plan')PREM.plan=el.value});
-document.addEventListener('input',e=>{const el=e.target;if(el.dataset&&el.dataset.pch&&el.dataset.pch!=='plan')PREM[el.dataset.pch]=el.value});
+document.addEventListener('change',e=>{const el=e.target;if(el.dataset&&el.dataset.pform){PREM.formule=el.dataset.pform;const y=window.scrollY;vueRevenu();window.scrollTo(0,y)}if(el.dataset&&el.dataset.pch==='plan')PREM.plan=el.value;if(el.dataset&&el.dataset.pch==='mois'){PREM.mois=+el.value;const t=$('ptotal');if(t&&PRIX_P[PREM.formule])t.textContent=nb(PRIX_P[PREM.formule]*PREM.mois)+' FCFA'}});
+document.addEventListener('input',e=>{const el=e.target;if(el.dataset&&el.dataset.pch&&el.dataset.pch!=='plan'&&el.dataset.pch!=='mois')PREM[el.dataset.pch]=el.value});
 
 /* ---------- Suivi journalier d'une activité (cahier de suivi) ---------- */
 let SUIVI_MOIS={};
