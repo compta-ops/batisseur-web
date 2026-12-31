@@ -749,7 +749,7 @@ async function chargerPlans(){
   if(!jeton)return;
   try{const r=await api('pont_plans',{p_jeton:jeton});REV.plans=r.plans||[];REV.quota=r.quota||null;REV.erreur=''}
   catch(x){REV.erreur=x.message==='Failed to fetch'?L('Hors connexion : tes plans s\'afficheront quand tu seras connecté.'):x.message}
-  REV.charge=true;
+  REV.charge=true;REV.t=Date.now();
 }
 const liste=a=>'<ul>'+(a||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
 const nb=n=>(Math.round(+n||0)).toLocaleString('fr-FR').replace(/\u202f|\u00a0| /g,'\u00a0');
@@ -780,6 +780,7 @@ function planHTML(p,id,lect,pdf){
 const AVERT=()=>L('Plan préparé avec l\'assistant d\'analyse Bâtisseur. Les montants sont des estimations : vérifie les prix et la demande sur place avant de dépenser. Aucun gain n\'est garanti.');
 async function vueRevenu(){
   const v=$('revenuVue');if(!v)return;
+  if(REV.charge&&plusOk()&&!REV.enCours&&Date.now()-(REV.t||0)>15000){REV.t=Date.now();chargerPlans().then(()=>{if(vueOutil==='revenuVue')vueRevenu()})}
   if(!REV.charge&&plusOk()){v.innerHTML='<h1>'+L('Autre source de revenu')+'</h1><div class="carte"><p class="aide" style="text-align:center">'+L('Chargement…')+'</p></div>';await chargerPlans();if(vueOutil!=='revenuVue')return}
   let h='<h1>'+L('Autre source de revenu')+'</h1>';
   h+='<div class="carte"><p class="intro" style="margin:0 auto 6px">'+L('Tu as une idée pour gagner un peu plus, même floue ? Décris-la : l\'assistant Bâtisseur l\'analyse pour ton pays et te prépare un plan avec tes clients, un tableau forces et faiblesses, un budget de départ et les étapes semaine par semaine.')+'</p></div>';
@@ -880,7 +881,7 @@ async function analyser(){
     if(!r.ok)throw new Error(j.message||L('Problème de connexion. Réessaie.'));
     REV.brouillon={};REV.ouvert=j.id;toast(L('Ton plan est prêt !'));
     await chargerPlans();
-  }catch(x){REV.erreur=x.message==='Failed to fetch'?L('Hors connexion : reconnecte-toi à Internet puis réessaie.'):x.message}
+  }catch(x){REV.erreur=x.message==='Failed to fetch'?L('Hors connexion : reconnecte-toi à Internet puis réessaie.'):x.message;await chargerPlans();if(REV.plans.length&&REV.plans[0]&&Date.now()-new Date(REV.plans[0].cree_le)<300000){REV.erreur='';REV.ouvert=REV.plans[0].id;REV.brouillon={}}}
   REV.enCours=false;if(vueOutil==='revenuVue')vueRevenu();
   if(REV.ouvert){const d=document.querySelector('[data-rplan="'+REV.ouvert+'"]');if(d)d.scrollIntoView({behavior:'smooth'})}
 }
